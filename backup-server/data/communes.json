@@ -1,0 +1,1686 @@
+{
+  "_note": "بيانات مرجعية تجريبية (ليست التصدير الرسمي). استبدلها بتصدير نفتال عبر tools/import-reference.js",
+  "sample": true,
+  "communes": [
+    {
+      "CODE_COMMUNE": "0101",
+      "CODE_WILAYA": "01",
+      "DESIGNATION": "Adrar",
+      "DESIGNATION_ar": "أدرار",
+      "Wilaya": {
+        "DESIGNATION": "Adrar",
+        "DESIGNATION_ar": "أدرار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0102",
+      "CODE_WILAYA": "01",
+      "DESIGNATION": "Reggane",
+      "DESIGNATION_ar": "رقان",
+      "Wilaya": {
+        "DESIGNATION": "Adrar",
+        "DESIGNATION_ar": "أدرار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0103",
+      "CODE_WILAYA": "01",
+      "DESIGNATION": "Aoulef",
+      "DESIGNATION_ar": "أولف",
+      "Wilaya": {
+        "DESIGNATION": "Adrar",
+        "DESIGNATION_ar": "أدرار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0201",
+      "CODE_WILAYA": "02",
+      "DESIGNATION": "Chlef",
+      "DESIGNATION_ar": "الشلف",
+      "Wilaya": {
+        "DESIGNATION": "Chlef",
+        "DESIGNATION_ar": "الشلف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0202",
+      "CODE_WILAYA": "02",
+      "DESIGNATION": "Ténès",
+      "DESIGNATION_ar": "تنس",
+      "Wilaya": {
+        "DESIGNATION": "Chlef",
+        "DESIGNATION_ar": "الشلف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0203",
+      "CODE_WILAYA": "02",
+      "DESIGNATION": "Boukadir",
+      "DESIGNATION_ar": "بوقادير",
+      "Wilaya": {
+        "DESIGNATION": "Chlef",
+        "DESIGNATION_ar": "الشلف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0301",
+      "CODE_WILAYA": "03",
+      "DESIGNATION": "Laghouat",
+      "DESIGNATION_ar": "الأغواط",
+      "Wilaya": {
+        "DESIGNATION": "Laghouat",
+        "DESIGNATION_ar": "الأغواط"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0302",
+      "CODE_WILAYA": "03",
+      "DESIGNATION": "Aflou",
+      "DESIGNATION_ar": "أفلو",
+      "Wilaya": {
+        "DESIGNATION": "Laghouat",
+        "DESIGNATION_ar": "الأغواط"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0303",
+      "CODE_WILAYA": "03",
+      "DESIGNATION": "Hassi R'Mel",
+      "DESIGNATION_ar": "حاسي الرمل",
+      "Wilaya": {
+        "DESIGNATION": "Laghouat",
+        "DESIGNATION_ar": "الأغواط"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0401",
+      "CODE_WILAYA": "04",
+      "DESIGNATION": "Oum El Bouaghi",
+      "DESIGNATION_ar": "أم البواقي",
+      "Wilaya": {
+        "DESIGNATION": "Oum El Bouaghi",
+        "DESIGNATION_ar": "أم البواقي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0402",
+      "CODE_WILAYA": "04",
+      "DESIGNATION": "Aïn Beïda",
+      "DESIGNATION_ar": "عين البيضاء",
+      "Wilaya": {
+        "DESIGNATION": "Oum El Bouaghi",
+        "DESIGNATION_ar": "أم البواقي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0403",
+      "CODE_WILAYA": "04",
+      "DESIGNATION": "Aïn M'lila",
+      "DESIGNATION_ar": "عين مليلة",
+      "Wilaya": {
+        "DESIGNATION": "Oum El Bouaghi",
+        "DESIGNATION_ar": "أم البواقي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0501",
+      "CODE_WILAYA": "05",
+      "DESIGNATION": "Batna",
+      "DESIGNATION_ar": "باتنة",
+      "Wilaya": {
+        "DESIGNATION": "Batna",
+        "DESIGNATION_ar": "باتنة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0502",
+      "CODE_WILAYA": "05",
+      "DESIGNATION": "Barika",
+      "DESIGNATION_ar": "بريكة",
+      "Wilaya": {
+        "DESIGNATION": "Batna",
+        "DESIGNATION_ar": "باتنة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0503",
+      "CODE_WILAYA": "05",
+      "DESIGNATION": "Merouana",
+      "DESIGNATION_ar": "مروانة",
+      "Wilaya": {
+        "DESIGNATION": "Batna",
+        "DESIGNATION_ar": "باتنة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0601",
+      "CODE_WILAYA": "06",
+      "DESIGNATION": "Béjaïa",
+      "DESIGNATION_ar": "بجاية",
+      "Wilaya": {
+        "DESIGNATION": "Béjaïa",
+        "DESIGNATION_ar": "بجاية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0602",
+      "CODE_WILAYA": "06",
+      "DESIGNATION": "Akbou",
+      "DESIGNATION_ar": "أقبو",
+      "Wilaya": {
+        "DESIGNATION": "Béjaïa",
+        "DESIGNATION_ar": "بجاية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0603",
+      "CODE_WILAYA": "06",
+      "DESIGNATION": "Kherrata",
+      "DESIGNATION_ar": "خراطة",
+      "Wilaya": {
+        "DESIGNATION": "Béjaïa",
+        "DESIGNATION_ar": "بجاية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0701",
+      "CODE_WILAYA": "07",
+      "DESIGNATION": "Biskra",
+      "DESIGNATION_ar": "بسكرة",
+      "Wilaya": {
+        "DESIGNATION": "Biskra",
+        "DESIGNATION_ar": "بسكرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0702",
+      "CODE_WILAYA": "07",
+      "DESIGNATION": "Tolga",
+      "DESIGNATION_ar": "طولقة",
+      "Wilaya": {
+        "DESIGNATION": "Biskra",
+        "DESIGNATION_ar": "بسكرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0703",
+      "CODE_WILAYA": "07",
+      "DESIGNATION": "Sidi Okba",
+      "DESIGNATION_ar": "سيدي عقبة",
+      "Wilaya": {
+        "DESIGNATION": "Biskra",
+        "DESIGNATION_ar": "بسكرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0801",
+      "CODE_WILAYA": "08",
+      "DESIGNATION": "Béchar",
+      "DESIGNATION_ar": "بشار",
+      "Wilaya": {
+        "DESIGNATION": "Béchar",
+        "DESIGNATION_ar": "بشار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0802",
+      "CODE_WILAYA": "08",
+      "DESIGNATION": "Kenadsa",
+      "DESIGNATION_ar": "القنادسة",
+      "Wilaya": {
+        "DESIGNATION": "Béchar",
+        "DESIGNATION_ar": "بشار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0803",
+      "CODE_WILAYA": "08",
+      "DESIGNATION": "Abadla",
+      "DESIGNATION_ar": "العبادلة",
+      "Wilaya": {
+        "DESIGNATION": "Béchar",
+        "DESIGNATION_ar": "بشار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0901",
+      "CODE_WILAYA": "09",
+      "DESIGNATION": "Blida",
+      "DESIGNATION_ar": "البليدة",
+      "Wilaya": {
+        "DESIGNATION": "Blida",
+        "DESIGNATION_ar": "البليدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0902",
+      "CODE_WILAYA": "09",
+      "DESIGNATION": "Boufarik",
+      "DESIGNATION_ar": "بوفاريك",
+      "Wilaya": {
+        "DESIGNATION": "Blida",
+        "DESIGNATION_ar": "البليدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "0903",
+      "CODE_WILAYA": "09",
+      "DESIGNATION": "Larbaâ",
+      "DESIGNATION_ar": "الأربعاء",
+      "Wilaya": {
+        "DESIGNATION": "Blida",
+        "DESIGNATION_ar": "البليدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1001",
+      "CODE_WILAYA": "10",
+      "DESIGNATION": "Bouira",
+      "DESIGNATION_ar": "البويرة",
+      "Wilaya": {
+        "DESIGNATION": "Bouira",
+        "DESIGNATION_ar": "البويرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1002",
+      "CODE_WILAYA": "10",
+      "DESIGNATION": "Lakhdaria",
+      "DESIGNATION_ar": "الأخضرية",
+      "Wilaya": {
+        "DESIGNATION": "Bouira",
+        "DESIGNATION_ar": "البويرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1003",
+      "CODE_WILAYA": "10",
+      "DESIGNATION": "Sour El Ghozlane",
+      "DESIGNATION_ar": "سور الغزلان",
+      "Wilaya": {
+        "DESIGNATION": "Bouira",
+        "DESIGNATION_ar": "البويرة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1101",
+      "CODE_WILAYA": "11",
+      "DESIGNATION": "Tamanrasset",
+      "DESIGNATION_ar": "تمنراست",
+      "Wilaya": {
+        "DESIGNATION": "Tamanrasset",
+        "DESIGNATION_ar": "تمنراست"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1102",
+      "CODE_WILAYA": "11",
+      "DESIGNATION": "Abalessa",
+      "DESIGNATION_ar": "أبلسة",
+      "Wilaya": {
+        "DESIGNATION": "Tamanrasset",
+        "DESIGNATION_ar": "تمنراست"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1201",
+      "CODE_WILAYA": "12",
+      "DESIGNATION": "Tébessa",
+      "DESIGNATION_ar": "تبسة",
+      "Wilaya": {
+        "DESIGNATION": "Tébessa",
+        "DESIGNATION_ar": "تبسة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1202",
+      "CODE_WILAYA": "12",
+      "DESIGNATION": "Bir El Ater",
+      "DESIGNATION_ar": "بير العاتر",
+      "Wilaya": {
+        "DESIGNATION": "Tébessa",
+        "DESIGNATION_ar": "تبسة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1203",
+      "CODE_WILAYA": "12",
+      "DESIGNATION": "Cheria",
+      "DESIGNATION_ar": "الشريعة",
+      "Wilaya": {
+        "DESIGNATION": "Tébessa",
+        "DESIGNATION_ar": "تبسة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1301",
+      "CODE_WILAYA": "13",
+      "DESIGNATION": "Tlemcen",
+      "DESIGNATION_ar": "تلمسان",
+      "Wilaya": {
+        "DESIGNATION": "Tlemcen",
+        "DESIGNATION_ar": "تلمسان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1302",
+      "CODE_WILAYA": "13",
+      "DESIGNATION": "Maghnia",
+      "DESIGNATION_ar": "مغنية",
+      "Wilaya": {
+        "DESIGNATION": "Tlemcen",
+        "DESIGNATION_ar": "تلمسان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1303",
+      "CODE_WILAYA": "13",
+      "DESIGNATION": "Remchi",
+      "DESIGNATION_ar": "الرمشي",
+      "Wilaya": {
+        "DESIGNATION": "Tlemcen",
+        "DESIGNATION_ar": "تلمسان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1401",
+      "CODE_WILAYA": "14",
+      "DESIGNATION": "Tiaret",
+      "DESIGNATION_ar": "تيارت",
+      "Wilaya": {
+        "DESIGNATION": "Tiaret",
+        "DESIGNATION_ar": "تيارت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1402",
+      "CODE_WILAYA": "14",
+      "DESIGNATION": "Frenda",
+      "DESIGNATION_ar": "فرندة",
+      "Wilaya": {
+        "DESIGNATION": "Tiaret",
+        "DESIGNATION_ar": "تيارت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1403",
+      "CODE_WILAYA": "14",
+      "DESIGNATION": "Sougueur",
+      "DESIGNATION_ar": "سوقر",
+      "Wilaya": {
+        "DESIGNATION": "Tiaret",
+        "DESIGNATION_ar": "تيارت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1501",
+      "CODE_WILAYA": "15",
+      "DESIGNATION": "Tizi Ouzou",
+      "DESIGNATION_ar": "تيزي وزو",
+      "Wilaya": {
+        "DESIGNATION": "Tizi Ouzou",
+        "DESIGNATION_ar": "تيزي وزو"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1502",
+      "CODE_WILAYA": "15",
+      "DESIGNATION": "Azazga",
+      "DESIGNATION_ar": "عزازقة",
+      "Wilaya": {
+        "DESIGNATION": "Tizi Ouzou",
+        "DESIGNATION_ar": "تيزي وزو"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1503",
+      "CODE_WILAYA": "15",
+      "DESIGNATION": "Draâ Ben Khedda",
+      "DESIGNATION_ar": "ذراع بن خدة",
+      "Wilaya": {
+        "DESIGNATION": "Tizi Ouzou",
+        "DESIGNATION_ar": "تيزي وزو"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1601",
+      "CODE_WILAYA": "16",
+      "DESIGNATION": "Alger Centre",
+      "DESIGNATION_ar": "الجزائر الوسطى",
+      "Wilaya": {
+        "DESIGNATION": "Alger",
+        "DESIGNATION_ar": "الجزائر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1602",
+      "CODE_WILAYA": "16",
+      "DESIGNATION": "Bab Ezzouar",
+      "DESIGNATION_ar": "باب الزوار",
+      "Wilaya": {
+        "DESIGNATION": "Alger",
+        "DESIGNATION_ar": "الجزائر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1603",
+      "CODE_WILAYA": "16",
+      "DESIGNATION": "Hydra",
+      "DESIGNATION_ar": "حيدرة",
+      "Wilaya": {
+        "DESIGNATION": "Alger",
+        "DESIGNATION_ar": "الجزائر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1604",
+      "CODE_WILAYA": "16",
+      "DESIGNATION": "Kouba",
+      "DESIGNATION_ar": "القبة",
+      "Wilaya": {
+        "DESIGNATION": "Alger",
+        "DESIGNATION_ar": "الجزائر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1605",
+      "CODE_WILAYA": "16",
+      "DESIGNATION": "Bir Mourad Raïs",
+      "DESIGNATION_ar": "بئر مراد رايس",
+      "Wilaya": {
+        "DESIGNATION": "Alger",
+        "DESIGNATION_ar": "الجزائر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1701",
+      "CODE_WILAYA": "17",
+      "DESIGNATION": "Djelfa",
+      "DESIGNATION_ar": "الجلفة",
+      "Wilaya": {
+        "DESIGNATION": "Djelfa",
+        "DESIGNATION_ar": "الجلفة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1702",
+      "CODE_WILAYA": "17",
+      "DESIGNATION": "Aïn Oussera",
+      "DESIGNATION_ar": "عين وسارة",
+      "Wilaya": {
+        "DESIGNATION": "Djelfa",
+        "DESIGNATION_ar": "الجلفة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1703",
+      "CODE_WILAYA": "17",
+      "DESIGNATION": "Messaad",
+      "DESIGNATION_ar": "مسعد",
+      "Wilaya": {
+        "DESIGNATION": "Djelfa",
+        "DESIGNATION_ar": "الجلفة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1801",
+      "CODE_WILAYA": "18",
+      "DESIGNATION": "Jijel",
+      "DESIGNATION_ar": "جيجل",
+      "Wilaya": {
+        "DESIGNATION": "Jijel",
+        "DESIGNATION_ar": "جيجل"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1802",
+      "CODE_WILAYA": "18",
+      "DESIGNATION": "Taher",
+      "DESIGNATION_ar": "الطاهير",
+      "Wilaya": {
+        "DESIGNATION": "Jijel",
+        "DESIGNATION_ar": "جيجل"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1803",
+      "CODE_WILAYA": "18",
+      "DESIGNATION": "El Milia",
+      "DESIGNATION_ar": "الميلية",
+      "Wilaya": {
+        "DESIGNATION": "Jijel",
+        "DESIGNATION_ar": "جيجل"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1901",
+      "CODE_WILAYA": "19",
+      "DESIGNATION": "Sétif",
+      "DESIGNATION_ar": "سطيف",
+      "Wilaya": {
+        "DESIGNATION": "Sétif",
+        "DESIGNATION_ar": "سطيف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1902",
+      "CODE_WILAYA": "19",
+      "DESIGNATION": "El Eulma",
+      "DESIGNATION_ar": "العلمة",
+      "Wilaya": {
+        "DESIGNATION": "Sétif",
+        "DESIGNATION_ar": "سطيف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "1903",
+      "CODE_WILAYA": "19",
+      "DESIGNATION": "Aïn Oulmene",
+      "DESIGNATION_ar": "عين ولمان",
+      "Wilaya": {
+        "DESIGNATION": "Sétif",
+        "DESIGNATION_ar": "سطيف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2001",
+      "CODE_WILAYA": "20",
+      "DESIGNATION": "Saïda",
+      "DESIGNATION_ar": "سعيدة",
+      "Wilaya": {
+        "DESIGNATION": "Saïda",
+        "DESIGNATION_ar": "سعيدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2002",
+      "CODE_WILAYA": "20",
+      "DESIGNATION": "Aïn El Hadjar",
+      "DESIGNATION_ar": "عين الحجر",
+      "Wilaya": {
+        "DESIGNATION": "Saïda",
+        "DESIGNATION_ar": "سعيدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2003",
+      "CODE_WILAYA": "20",
+      "DESIGNATION": "Ouled Brahim",
+      "DESIGNATION_ar": "أولاد براهيم",
+      "Wilaya": {
+        "DESIGNATION": "Saïda",
+        "DESIGNATION_ar": "سعيدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2101",
+      "CODE_WILAYA": "21",
+      "DESIGNATION": "Skikda",
+      "DESIGNATION_ar": "سكيكدة",
+      "Wilaya": {
+        "DESIGNATION": "Skikda",
+        "DESIGNATION_ar": "سكيكدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2102",
+      "CODE_WILAYA": "21",
+      "DESIGNATION": "Collo",
+      "DESIGNATION_ar": "القل",
+      "Wilaya": {
+        "DESIGNATION": "Skikda",
+        "DESIGNATION_ar": "سكيكدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2103",
+      "CODE_WILAYA": "21",
+      "DESIGNATION": "Azzaba",
+      "DESIGNATION_ar": "عزابة",
+      "Wilaya": {
+        "DESIGNATION": "Skikda",
+        "DESIGNATION_ar": "سكيكدة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2201",
+      "CODE_WILAYA": "22",
+      "DESIGNATION": "Sidi Bel Abbès",
+      "DESIGNATION_ar": "سيدي بلعباس",
+      "Wilaya": {
+        "DESIGNATION": "Sidi Bel Abbès",
+        "DESIGNATION_ar": "سيدي بلعباس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2202",
+      "CODE_WILAYA": "22",
+      "DESIGNATION": "Telagh",
+      "DESIGNATION_ar": "تلاغ",
+      "Wilaya": {
+        "DESIGNATION": "Sidi Bel Abbès",
+        "DESIGNATION_ar": "سيدي بلعباس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2203",
+      "CODE_WILAYA": "22",
+      "DESIGNATION": "Sfisef",
+      "DESIGNATION_ar": "سفيزف",
+      "Wilaya": {
+        "DESIGNATION": "Sidi Bel Abbès",
+        "DESIGNATION_ar": "سيدي بلعباس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2301",
+      "CODE_WILAYA": "23",
+      "DESIGNATION": "Annaba",
+      "DESIGNATION_ar": "عنابة",
+      "Wilaya": {
+        "DESIGNATION": "Annaba",
+        "DESIGNATION_ar": "عنابة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2302",
+      "CODE_WILAYA": "23",
+      "DESIGNATION": "El Bouni",
+      "DESIGNATION_ar": "البوني",
+      "Wilaya": {
+        "DESIGNATION": "Annaba",
+        "DESIGNATION_ar": "عنابة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2303",
+      "CODE_WILAYA": "23",
+      "DESIGNATION": "Seraïdi",
+      "DESIGNATION_ar": "سرايدي",
+      "Wilaya": {
+        "DESIGNATION": "Annaba",
+        "DESIGNATION_ar": "عنابة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2401",
+      "CODE_WILAYA": "24",
+      "DESIGNATION": "Guelma",
+      "DESIGNATION_ar": "قالمة",
+      "Wilaya": {
+        "DESIGNATION": "Guelma",
+        "DESIGNATION_ar": "قالمة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2402",
+      "CODE_WILAYA": "24",
+      "DESIGNATION": "Oued Zenati",
+      "DESIGNATION_ar": "وادي الزناتي",
+      "Wilaya": {
+        "DESIGNATION": "Guelma",
+        "DESIGNATION_ar": "قالمة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2403",
+      "CODE_WILAYA": "24",
+      "DESIGNATION": "Bouchegouf",
+      "DESIGNATION_ar": "بوشقوف",
+      "Wilaya": {
+        "DESIGNATION": "Guelma",
+        "DESIGNATION_ar": "قالمة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2501",
+      "CODE_WILAYA": "25",
+      "DESIGNATION": "Constantine",
+      "DESIGNATION_ar": "قسنطينة",
+      "Wilaya": {
+        "DESIGNATION": "Constantine",
+        "DESIGNATION_ar": "قسنطينة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2502",
+      "CODE_WILAYA": "25",
+      "DESIGNATION": "El Khroub",
+      "DESIGNATION_ar": "الخروب",
+      "Wilaya": {
+        "DESIGNATION": "Constantine",
+        "DESIGNATION_ar": "قسنطينة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2503",
+      "CODE_WILAYA": "25",
+      "DESIGNATION": "Aïn Smara",
+      "DESIGNATION_ar": "عين السمارة",
+      "Wilaya": {
+        "DESIGNATION": "Constantine",
+        "DESIGNATION_ar": "قسنطينة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2601",
+      "CODE_WILAYA": "26",
+      "DESIGNATION": "Médéa",
+      "DESIGNATION_ar": "المدية",
+      "Wilaya": {
+        "DESIGNATION": "Médéa",
+        "DESIGNATION_ar": "المدية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2602",
+      "CODE_WILAYA": "26",
+      "DESIGNATION": "Berrouaghia",
+      "DESIGNATION_ar": "البرواقية",
+      "Wilaya": {
+        "DESIGNATION": "Médéa",
+        "DESIGNATION_ar": "المدية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2603",
+      "CODE_WILAYA": "26",
+      "DESIGNATION": "Ksar El Boukhari",
+      "DESIGNATION_ar": "قصر البخاري",
+      "Wilaya": {
+        "DESIGNATION": "Médéa",
+        "DESIGNATION_ar": "المدية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2701",
+      "CODE_WILAYA": "27",
+      "DESIGNATION": "Mostaganem",
+      "DESIGNATION_ar": "مستغانم",
+      "Wilaya": {
+        "DESIGNATION": "Mostaganem",
+        "DESIGNATION_ar": "مستغانم"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2702",
+      "CODE_WILAYA": "27",
+      "DESIGNATION": "Aïn Tédeles",
+      "DESIGNATION_ar": "عين تادلس",
+      "Wilaya": {
+        "DESIGNATION": "Mostaganem",
+        "DESIGNATION_ar": "مستغانم"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2703",
+      "CODE_WILAYA": "27",
+      "DESIGNATION": "Sidi Ali",
+      "DESIGNATION_ar": "سيدي علي",
+      "Wilaya": {
+        "DESIGNATION": "Mostaganem",
+        "DESIGNATION_ar": "مستغانم"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2801",
+      "CODE_WILAYA": "28",
+      "DESIGNATION": "M'Sila",
+      "DESIGNATION_ar": "المسيلة",
+      "Wilaya": {
+        "DESIGNATION": "M'Sila",
+        "DESIGNATION_ar": "المسيلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2802",
+      "CODE_WILAYA": "28",
+      "DESIGNATION": "Bou Saâda",
+      "DESIGNATION_ar": "بوسعادة",
+      "Wilaya": {
+        "DESIGNATION": "M'Sila",
+        "DESIGNATION_ar": "المسيلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2803",
+      "CODE_WILAYA": "28",
+      "DESIGNATION": "Sidi Aïssa",
+      "DESIGNATION_ar": "سيدي عيسى",
+      "Wilaya": {
+        "DESIGNATION": "M'Sila",
+        "DESIGNATION_ar": "المسيلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2901",
+      "CODE_WILAYA": "29",
+      "DESIGNATION": "Mascara",
+      "DESIGNATION_ar": "معسكر",
+      "Wilaya": {
+        "DESIGNATION": "Mascara",
+        "DESIGNATION_ar": "معسكر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2902",
+      "CODE_WILAYA": "29",
+      "DESIGNATION": "Sig",
+      "DESIGNATION_ar": "سيق",
+      "Wilaya": {
+        "DESIGNATION": "Mascara",
+        "DESIGNATION_ar": "معسكر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "2903",
+      "CODE_WILAYA": "29",
+      "DESIGNATION": "Mohammadia",
+      "DESIGNATION_ar": "المحمدية",
+      "Wilaya": {
+        "DESIGNATION": "Mascara",
+        "DESIGNATION_ar": "معسكر"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3001",
+      "CODE_WILAYA": "30",
+      "DESIGNATION": "Ouargla",
+      "DESIGNATION_ar": "ورقلة",
+      "Wilaya": {
+        "DESIGNATION": "Ouargla",
+        "DESIGNATION_ar": "ورقلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3002",
+      "CODE_WILAYA": "30",
+      "DESIGNATION": "Hassi Messaoud",
+      "DESIGNATION_ar": "حاسي مسعود",
+      "Wilaya": {
+        "DESIGNATION": "Ouargla",
+        "DESIGNATION_ar": "ورقلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3003",
+      "CODE_WILAYA": "30",
+      "DESIGNATION": "N'Goussa",
+      "DESIGNATION_ar": "انقوسة",
+      "Wilaya": {
+        "DESIGNATION": "Ouargla",
+        "DESIGNATION_ar": "ورقلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3101",
+      "CODE_WILAYA": "31",
+      "DESIGNATION": "Oran",
+      "DESIGNATION_ar": "وهران",
+      "Wilaya": {
+        "DESIGNATION": "Oran",
+        "DESIGNATION_ar": "وهران"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3102",
+      "CODE_WILAYA": "31",
+      "DESIGNATION": "Es Sénia",
+      "DESIGNATION_ar": "السانية",
+      "Wilaya": {
+        "DESIGNATION": "Oran",
+        "DESIGNATION_ar": "وهران"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3103",
+      "CODE_WILAYA": "31",
+      "DESIGNATION": "Bir El Djir",
+      "DESIGNATION_ar": "بئر الجير",
+      "Wilaya": {
+        "DESIGNATION": "Oran",
+        "DESIGNATION_ar": "وهران"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3104",
+      "CODE_WILAYA": "31",
+      "DESIGNATION": "Aïn El Turk",
+      "DESIGNATION_ar": "عين الترك",
+      "Wilaya": {
+        "DESIGNATION": "Oran",
+        "DESIGNATION_ar": "وهران"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3201",
+      "CODE_WILAYA": "32",
+      "DESIGNATION": "El Bayadh",
+      "DESIGNATION_ar": "البيض",
+      "Wilaya": {
+        "DESIGNATION": "El Bayadh",
+        "DESIGNATION_ar": "البيض"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3202",
+      "CODE_WILAYA": "32",
+      "DESIGNATION": "Bougtoub",
+      "DESIGNATION_ar": "بوقطب",
+      "Wilaya": {
+        "DESIGNATION": "El Bayadh",
+        "DESIGNATION_ar": "البيض"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3203",
+      "CODE_WILAYA": "32",
+      "DESIGNATION": "Rogassa",
+      "DESIGNATION_ar": "رقاصة",
+      "Wilaya": {
+        "DESIGNATION": "El Bayadh",
+        "DESIGNATION_ar": "البيض"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3301",
+      "CODE_WILAYA": "33",
+      "DESIGNATION": "Illizi",
+      "DESIGNATION_ar": "إليزي",
+      "Wilaya": {
+        "DESIGNATION": "Illizi",
+        "DESIGNATION_ar": "إليزي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3302",
+      "CODE_WILAYA": "33",
+      "DESIGNATION": "In Amenas",
+      "DESIGNATION_ar": "عين أميناس",
+      "Wilaya": {
+        "DESIGNATION": "Illizi",
+        "DESIGNATION_ar": "إليزي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3303",
+      "CODE_WILAYA": "33",
+      "DESIGNATION": "Bordj Omar Driss",
+      "DESIGNATION_ar": "برج عمر إدريس",
+      "Wilaya": {
+        "DESIGNATION": "Illizi",
+        "DESIGNATION_ar": "إليزي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3401",
+      "CODE_WILAYA": "34",
+      "DESIGNATION": "Bordj Bou Arreridj",
+      "DESIGNATION_ar": "برج بوعريريج",
+      "Wilaya": {
+        "DESIGNATION": "Bordj Bou Arreridj",
+        "DESIGNATION_ar": "برج بوعريريج"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3402",
+      "CODE_WILAYA": "34",
+      "DESIGNATION": "Ras El Oued",
+      "DESIGNATION_ar": "رأس الوادي",
+      "Wilaya": {
+        "DESIGNATION": "Bordj Bou Arreridj",
+        "DESIGNATION_ar": "برج بوعريريج"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3403",
+      "CODE_WILAYA": "34",
+      "DESIGNATION": "Bordj Zemoura",
+      "DESIGNATION_ar": "برج زمورة",
+      "Wilaya": {
+        "DESIGNATION": "Bordj Bou Arreridj",
+        "DESIGNATION_ar": "برج بوعريريج"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3501",
+      "CODE_WILAYA": "35",
+      "DESIGNATION": "Boumerdès",
+      "DESIGNATION_ar": "بومرداس",
+      "Wilaya": {
+        "DESIGNATION": "Boumerdès",
+        "DESIGNATION_ar": "بومرداس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3502",
+      "CODE_WILAYA": "35",
+      "DESIGNATION": "Boudouaou",
+      "DESIGNATION_ar": "بودواو",
+      "Wilaya": {
+        "DESIGNATION": "Boumerdès",
+        "DESIGNATION_ar": "بومرداس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3503",
+      "CODE_WILAYA": "35",
+      "DESIGNATION": "Dellys",
+      "DESIGNATION_ar": "دلس",
+      "Wilaya": {
+        "DESIGNATION": "Boumerdès",
+        "DESIGNATION_ar": "بومرداس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3601",
+      "CODE_WILAYA": "36",
+      "DESIGNATION": "El Tarf",
+      "DESIGNATION_ar": "الطارف",
+      "Wilaya": {
+        "DESIGNATION": "El Tarf",
+        "DESIGNATION_ar": "الطارف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3602",
+      "CODE_WILAYA": "36",
+      "DESIGNATION": "El Kala",
+      "DESIGNATION_ar": "القالة",
+      "Wilaya": {
+        "DESIGNATION": "El Tarf",
+        "DESIGNATION_ar": "الطارف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3603",
+      "CODE_WILAYA": "36",
+      "DESIGNATION": "Besbes",
+      "DESIGNATION_ar": "البسباس",
+      "Wilaya": {
+        "DESIGNATION": "El Tarf",
+        "DESIGNATION_ar": "الطارف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3701",
+      "CODE_WILAYA": "37",
+      "DESIGNATION": "Tindouf",
+      "DESIGNATION_ar": "تندوف",
+      "Wilaya": {
+        "DESIGNATION": "Tindouf",
+        "DESIGNATION_ar": "تندوف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3702",
+      "CODE_WILAYA": "37",
+      "DESIGNATION": "Oum El Assel",
+      "DESIGNATION_ar": "أم العسل",
+      "Wilaya": {
+        "DESIGNATION": "Tindouf",
+        "DESIGNATION_ar": "تندوف"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3801",
+      "CODE_WILAYA": "38",
+      "DESIGNATION": "Tissemsilt",
+      "DESIGNATION_ar": "تيسمسيلت",
+      "Wilaya": {
+        "DESIGNATION": "Tissemsilt",
+        "DESIGNATION_ar": "تيسمسيلت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3802",
+      "CODE_WILAYA": "38",
+      "DESIGNATION": "Theniet El Had",
+      "DESIGNATION_ar": "ثنية الحد",
+      "Wilaya": {
+        "DESIGNATION": "Tissemsilt",
+        "DESIGNATION_ar": "تيسمسيلت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3803",
+      "CODE_WILAYA": "38",
+      "DESIGNATION": "Bordj Bounaama",
+      "DESIGNATION_ar": "برج بونعامة",
+      "Wilaya": {
+        "DESIGNATION": "Tissemsilt",
+        "DESIGNATION_ar": "تيسمسيلت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3901",
+      "CODE_WILAYA": "39",
+      "DESIGNATION": "El Oued",
+      "DESIGNATION_ar": "الوادي",
+      "Wilaya": {
+        "DESIGNATION": "El Oued",
+        "DESIGNATION_ar": "الوادي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3902",
+      "CODE_WILAYA": "39",
+      "DESIGNATION": "Guemar",
+      "DESIGNATION_ar": "قمار",
+      "Wilaya": {
+        "DESIGNATION": "El Oued",
+        "DESIGNATION_ar": "الوادي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "3903",
+      "CODE_WILAYA": "39",
+      "DESIGNATION": "Debila",
+      "DESIGNATION_ar": "الدبيلة",
+      "Wilaya": {
+        "DESIGNATION": "El Oued",
+        "DESIGNATION_ar": "الوادي"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4001",
+      "CODE_WILAYA": "40",
+      "DESIGNATION": "Khenchela",
+      "DESIGNATION_ar": "خنشلة",
+      "Wilaya": {
+        "DESIGNATION": "Khenchela",
+        "DESIGNATION_ar": "خنشلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4002",
+      "CODE_WILAYA": "40",
+      "DESIGNATION": "Kais",
+      "DESIGNATION_ar": "قايس",
+      "Wilaya": {
+        "DESIGNATION": "Khenchela",
+        "DESIGNATION_ar": "خنشلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4003",
+      "CODE_WILAYA": "40",
+      "DESIGNATION": "Chechar",
+      "DESIGNATION_ar": "ششار",
+      "Wilaya": {
+        "DESIGNATION": "Khenchela",
+        "DESIGNATION_ar": "خنشلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4101",
+      "CODE_WILAYA": "41",
+      "DESIGNATION": "Souk Ahras",
+      "DESIGNATION_ar": "سوق أهراس",
+      "Wilaya": {
+        "DESIGNATION": "Souk Ahras",
+        "DESIGNATION_ar": "سوق أهراس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4102",
+      "CODE_WILAYA": "41",
+      "DESIGNATION": "Sedrata",
+      "DESIGNATION_ar": "سدراتة",
+      "Wilaya": {
+        "DESIGNATION": "Souk Ahras",
+        "DESIGNATION_ar": "سوق أهراس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4103",
+      "CODE_WILAYA": "41",
+      "DESIGNATION": "M'Daourouch",
+      "DESIGNATION_ar": "مداوروش",
+      "Wilaya": {
+        "DESIGNATION": "Souk Ahras",
+        "DESIGNATION_ar": "سوق أهراس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4201",
+      "CODE_WILAYA": "42",
+      "DESIGNATION": "Tipaza",
+      "DESIGNATION_ar": "تيبازة",
+      "Wilaya": {
+        "DESIGNATION": "Tipaza",
+        "DESIGNATION_ar": "تيبازة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4202",
+      "CODE_WILAYA": "42",
+      "DESIGNATION": "Cherchell",
+      "DESIGNATION_ar": "شرشال",
+      "Wilaya": {
+        "DESIGNATION": "Tipaza",
+        "DESIGNATION_ar": "تيبازة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4203",
+      "CODE_WILAYA": "42",
+      "DESIGNATION": "Koléa",
+      "DESIGNATION_ar": "القليعة",
+      "Wilaya": {
+        "DESIGNATION": "Tipaza",
+        "DESIGNATION_ar": "تيبازة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4301",
+      "CODE_WILAYA": "43",
+      "DESIGNATION": "Mila",
+      "DESIGNATION_ar": "ميلة",
+      "Wilaya": {
+        "DESIGNATION": "Mila",
+        "DESIGNATION_ar": "ميلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4302",
+      "CODE_WILAYA": "43",
+      "DESIGNATION": "Chelghoum Laïd",
+      "DESIGNATION_ar": "شلغوم العيد",
+      "Wilaya": {
+        "DESIGNATION": "Mila",
+        "DESIGNATION_ar": "ميلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4303",
+      "CODE_WILAYA": "43",
+      "DESIGNATION": "Tadjenanet",
+      "DESIGNATION_ar": "تاجنانت",
+      "Wilaya": {
+        "DESIGNATION": "Mila",
+        "DESIGNATION_ar": "ميلة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4401",
+      "CODE_WILAYA": "44",
+      "DESIGNATION": "Aïn Defla",
+      "DESIGNATION_ar": "عين الدفلى",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Defla",
+        "DESIGNATION_ar": "عين الدفلى"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4402",
+      "CODE_WILAYA": "44",
+      "DESIGNATION": "Khemis Miliana",
+      "DESIGNATION_ar": "خميس مليانة",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Defla",
+        "DESIGNATION_ar": "عين الدفلى"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4403",
+      "CODE_WILAYA": "44",
+      "DESIGNATION": "Miliana",
+      "DESIGNATION_ar": "مليانة",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Defla",
+        "DESIGNATION_ar": "عين الدفلى"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4501",
+      "CODE_WILAYA": "45",
+      "DESIGNATION": "Naâma",
+      "DESIGNATION_ar": "النعامة",
+      "Wilaya": {
+        "DESIGNATION": "Naâma",
+        "DESIGNATION_ar": "النعامة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4502",
+      "CODE_WILAYA": "45",
+      "DESIGNATION": "Mécheria",
+      "DESIGNATION_ar": "المشرية",
+      "Wilaya": {
+        "DESIGNATION": "Naâma",
+        "DESIGNATION_ar": "النعامة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4503",
+      "CODE_WILAYA": "45",
+      "DESIGNATION": "Aïn Sefra",
+      "DESIGNATION_ar": "عين الصفراء",
+      "Wilaya": {
+        "DESIGNATION": "Naâma",
+        "DESIGNATION_ar": "النعامة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4601",
+      "CODE_WILAYA": "46",
+      "DESIGNATION": "Aïn Témouchent",
+      "DESIGNATION_ar": "عين تموشنت",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Témouchent",
+        "DESIGNATION_ar": "عين تموشنت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4602",
+      "CODE_WILAYA": "46",
+      "DESIGNATION": "Beni Saf",
+      "DESIGNATION_ar": "بني صاف",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Témouchent",
+        "DESIGNATION_ar": "عين تموشنت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4603",
+      "CODE_WILAYA": "46",
+      "DESIGNATION": "Hammam Bou Hadjar",
+      "DESIGNATION_ar": "حمام بوحجر",
+      "Wilaya": {
+        "DESIGNATION": "Aïn Témouchent",
+        "DESIGNATION_ar": "عين تموشنت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4701",
+      "CODE_WILAYA": "47",
+      "DESIGNATION": "Ghardaïa",
+      "DESIGNATION_ar": "غرداية",
+      "Wilaya": {
+        "DESIGNATION": "Ghardaïa",
+        "DESIGNATION_ar": "غرداية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4702",
+      "CODE_WILAYA": "47",
+      "DESIGNATION": "Metlili",
+      "DESIGNATION_ar": "متليلي",
+      "Wilaya": {
+        "DESIGNATION": "Ghardaïa",
+        "DESIGNATION_ar": "غرداية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4703",
+      "CODE_WILAYA": "47",
+      "DESIGNATION": "Berriane",
+      "DESIGNATION_ar": "بريان",
+      "Wilaya": {
+        "DESIGNATION": "Ghardaïa",
+        "DESIGNATION_ar": "غرداية"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4801",
+      "CODE_WILAYA": "48",
+      "DESIGNATION": "Relizane",
+      "DESIGNATION_ar": "غليزان",
+      "Wilaya": {
+        "DESIGNATION": "Relizane",
+        "DESIGNATION_ar": "غليزان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4802",
+      "CODE_WILAYA": "48",
+      "DESIGNATION": "Oued Rhiou",
+      "DESIGNATION_ar": "وادي ارهيو",
+      "Wilaya": {
+        "DESIGNATION": "Relizane",
+        "DESIGNATION_ar": "غليزان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4803",
+      "CODE_WILAYA": "48",
+      "DESIGNATION": "Mazouna",
+      "DESIGNATION_ar": "مازونة",
+      "Wilaya": {
+        "DESIGNATION": "Relizane",
+        "DESIGNATION_ar": "غليزان"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4901",
+      "CODE_WILAYA": "49",
+      "DESIGNATION": "Timimoun",
+      "DESIGNATION_ar": "تيميمون",
+      "Wilaya": {
+        "DESIGNATION": "Timimoun",
+        "DESIGNATION_ar": "تيميمون"
+      }
+    },
+    {
+      "CODE_COMMUNE": "4902",
+      "CODE_WILAYA": "49",
+      "DESIGNATION": "Aougrout",
+      "DESIGNATION_ar": "أوقروت",
+      "Wilaya": {
+        "DESIGNATION": "Timimoun",
+        "DESIGNATION_ar": "تيميمون"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5001",
+      "CODE_WILAYA": "50",
+      "DESIGNATION": "Bordj Badji Mokhtar",
+      "DESIGNATION_ar": "برج باجي مختار",
+      "Wilaya": {
+        "DESIGNATION": "Bordj Badji Mokhtar",
+        "DESIGNATION_ar": "برج باجي مختار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5002",
+      "CODE_WILAYA": "50",
+      "DESIGNATION": "Timiaouine",
+      "DESIGNATION_ar": "تيمياوين",
+      "Wilaya": {
+        "DESIGNATION": "Bordj Badji Mokhtar",
+        "DESIGNATION_ar": "برج باجي مختار"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5101",
+      "CODE_WILAYA": "51",
+      "DESIGNATION": "Ouled Djellal",
+      "DESIGNATION_ar": "أولاد جلال",
+      "Wilaya": {
+        "DESIGNATION": "Ouled Djellal",
+        "DESIGNATION_ar": "أولاد جلال"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5102",
+      "CODE_WILAYA": "51",
+      "DESIGNATION": "Sidi Khaled",
+      "DESIGNATION_ar": "سيدي خالد",
+      "Wilaya": {
+        "DESIGNATION": "Ouled Djellal",
+        "DESIGNATION_ar": "أولاد جلال"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5103",
+      "CODE_WILAYA": "51",
+      "DESIGNATION": "Doucen",
+      "DESIGNATION_ar": "دوسن",
+      "Wilaya": {
+        "DESIGNATION": "Ouled Djellal",
+        "DESIGNATION_ar": "أولاد جلال"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5201",
+      "CODE_WILAYA": "52",
+      "DESIGNATION": "Béni Abbès",
+      "DESIGNATION_ar": "بني عباس",
+      "Wilaya": {
+        "DESIGNATION": "Béni Abbès",
+        "DESIGNATION_ar": "بني عباس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5202",
+      "CODE_WILAYA": "52",
+      "DESIGNATION": "Kerzaz",
+      "DESIGNATION_ar": "كرزاز",
+      "Wilaya": {
+        "DESIGNATION": "Béni Abbès",
+        "DESIGNATION_ar": "بني عباس"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5301",
+      "CODE_WILAYA": "53",
+      "DESIGNATION": "In Salah",
+      "DESIGNATION_ar": "عين صالح",
+      "Wilaya": {
+        "DESIGNATION": "In Salah",
+        "DESIGNATION_ar": "عين صالح"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5302",
+      "CODE_WILAYA": "53",
+      "DESIGNATION": "Foggaret Ezzoua",
+      "DESIGNATION_ar": "فقارة الزوى",
+      "Wilaya": {
+        "DESIGNATION": "In Salah",
+        "DESIGNATION_ar": "عين صالح"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5401",
+      "CODE_WILAYA": "54",
+      "DESIGNATION": "In Guezzam",
+      "DESIGNATION_ar": "عين قزام",
+      "Wilaya": {
+        "DESIGNATION": "In Guezzam",
+        "DESIGNATION_ar": "عين قزام"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5402",
+      "CODE_WILAYA": "54",
+      "DESIGNATION": "Tin Zaouatine",
+      "DESIGNATION_ar": "تين زواتين",
+      "Wilaya": {
+        "DESIGNATION": "In Guezzam",
+        "DESIGNATION_ar": "عين قزام"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5501",
+      "CODE_WILAYA": "55",
+      "DESIGNATION": "Touggourt",
+      "DESIGNATION_ar": "تقرت",
+      "Wilaya": {
+        "DESIGNATION": "Touggourt",
+        "DESIGNATION_ar": "تقرت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5502",
+      "CODE_WILAYA": "55",
+      "DESIGNATION": "Nezla",
+      "DESIGNATION_ar": "نزلة",
+      "Wilaya": {
+        "DESIGNATION": "Touggourt",
+        "DESIGNATION_ar": "تقرت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5503",
+      "CODE_WILAYA": "55",
+      "DESIGNATION": "Temacine",
+      "DESIGNATION_ar": "تماسين",
+      "Wilaya": {
+        "DESIGNATION": "Touggourt",
+        "DESIGNATION_ar": "تقرت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5601",
+      "CODE_WILAYA": "56",
+      "DESIGNATION": "Djanet",
+      "DESIGNATION_ar": "جانت",
+      "Wilaya": {
+        "DESIGNATION": "Djanet",
+        "DESIGNATION_ar": "جانت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5602",
+      "CODE_WILAYA": "56",
+      "DESIGNATION": "Bordj El Haouas",
+      "DESIGNATION_ar": "برج الحواس",
+      "Wilaya": {
+        "DESIGNATION": "Djanet",
+        "DESIGNATION_ar": "جانت"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5701",
+      "CODE_WILAYA": "57",
+      "DESIGNATION": "El M'Ghair",
+      "DESIGNATION_ar": "المغير",
+      "Wilaya": {
+        "DESIGNATION": "El M'Ghair",
+        "DESIGNATION_ar": "المغير"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5702",
+      "CODE_WILAYA": "57",
+      "DESIGNATION": "Djamaa",
+      "DESIGNATION_ar": "جامعة",
+      "Wilaya": {
+        "DESIGNATION": "El M'Ghair",
+        "DESIGNATION_ar": "المغير"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5703",
+      "CODE_WILAYA": "57",
+      "DESIGNATION": "Sidi Khelil",
+      "DESIGNATION_ar": "سيدي خليل",
+      "Wilaya": {
+        "DESIGNATION": "El M'Ghair",
+        "DESIGNATION_ar": "المغير"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5801",
+      "CODE_WILAYA": "58",
+      "DESIGNATION": "El Meniaa",
+      "DESIGNATION_ar": "المنيعة",
+      "Wilaya": {
+        "DESIGNATION": "El Meniaa",
+        "DESIGNATION_ar": "المنيعة"
+      }
+    },
+    {
+      "CODE_COMMUNE": "5802",
+      "CODE_WILAYA": "58",
+      "DESIGNATION": "Hassi Gara",
+      "DESIGNATION_ar": "حاسي القارة",
+      "Wilaya": {
+        "DESIGNATION": "El Meniaa",
+        "DESIGNATION_ar": "المنيعة"
+      }
+    }
+  ]
+}

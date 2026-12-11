@@ -1,0 +1,20 @@
+{
+  "startedAt": null,
+  "finishedAt": "2026-12-07T14:02:32.163Z",
+  "origin": "https://e-mahata.naftal.dz",
+  "outDir": "D:/mahata/e-mahata-clone",
+  "totalUrlsTried": 25,
+  "ok": 24,
+  "failures": [
+    {
+      "url": "https://e-mahata.naftal.dz/assets/order-$%7Bw.request.id%7D-qr.png",
+      "status": 500
+    }
+  ],
+  "crossOriginRefs": [
+    "https://www.naftal.dz/links/index.html"
+  ],
+  "typeMismatches": [],
+  "totalBytes": 1033434,
+  "approxMB": 1
+}

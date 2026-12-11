@@ -1,0 +1,24 @@
+{
+  "sessions": {
+    "rb8LSzHgE0M3W-wI8TajhH7KlEB8dOdlOk4ZeHHYF-E": {
+      "userId": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "createdAt": 1797025694776,
+      "expiresAt": 1797068894776
+    },
+    "XT4toO0CpvdJ1nQyslLLe2vwnRzcQ3jQrIlMahZsYaE": {
+      "userId": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "createdAt": 1797025874247,
+      "expiresAt": 1797026774247
+    },
+    "qcEkZrPo2ZZ9E4qMIkg_lUQrT0Yc1mNxSsJqUFjbDCk": {
+      "userId": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "createdAt": 1797026093818,
+      "expiresAt": 1797026693818
+    },
+    "JiuYdpWppXsu4NHaAHjHvl4blxiRhjoKgJZdqJB-MQk": {
+      "userId": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "createdAt": 1797026437825,
+      "expiresAt": 1797026497825
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "orders": [
+    {
+      "userId": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "status": "PRET",
+      "quantity": 1,
+      "unitPrice": 30000,
+      "totalPrice": 30000,
+      "codeCommune": "1203",
+      "communeName": "الشريعة",
+      "wilayaName": "تبسة",
+      "product": {
+        "code": "51361",
+        "brand": "CONTINENTAL",
+        "dimension": "235/85 R16C 114/111Q CCAT MIXTE",
+        "price": 30000
+      },
+      "customer": {
+        "firstName": "ujhhg",
+        "lastName": "hhgh",
+        "phoneNumber": "0542257310",
+        "email": "ghfdhgfgh@gmail.com",
+        "carteGrise": "01457-115-01"
+      },
+      "createdAt": "2026-12-11T21:56:50.067Z",
+      "updatedAt": "2026-12-11T21:56:50.067Z",
+      "qrUsed": false,
+      "id": 1000
+    }
+  ],
+  "nextId": 1002
+}

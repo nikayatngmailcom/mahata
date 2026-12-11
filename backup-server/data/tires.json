@@ -1,0 +1,3609 @@
+{
+  "source": "https://e-mahata.naftal.dz/api/tires",
+  "fetchedAt": "2026-12-11T21:36:02.086Z",
+  "reportedTotal": 400,
+  "count": 400,
+  "enabledCount": 246,
+  "products": [
+    {
+      "code": "50050",
+      "dimension": "225/70 R17 108 T XL FR GRABBER AT 3 PLUS",
+      "brand": "GENERAL TYRES",
+      "price": 32900,
+      "designation": "225/70 R17 108 T XL FR GRABBER AT 3 PLUS",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50051",
+      "dimension": "245/70 R16 111H XL FR GRABBER GT PLUS",
+      "brand": "GENERAL TYRES",
+      "price": 24000,
+      "designation": "245/70 R16 111H XL FR GRABBER GT PLUS",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50052",
+      "dimension": "255/40 ZR21 102Y XL FR  SportContact 6 RO1",
+      "brand": "CONTINENTAL",
+      "price": 41200,
+      "designation": "255/40 ZR21 102Y XL FR  SportContact 6 RO1",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50053",
+      "dimension": "275/45 R21 107Y FR SportContact 6 MO",
+      "brand": "CONTINENTAL",
+      "price": 31000,
+      "designation": "275/45 R21 107Y FR SportContact 6 MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50054",
+      "dimension": "285/45 R22 114Y XL FR  PremiumContact 6 MO",
+      "brand": "CONTINENTAL",
+      "price": 52800.009999999995,
+      "designation": "285/45 R22 114Y XL FR  PremiumContact 6 MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50057",
+      "dimension": "225/35 ZR19 (88Y) XL FR SportContact 7",
+      "brand": "CONTINENTAL",
+      "price": 26800,
+      "designation": "225/35 ZR19 (88Y) XL FR SportContact 7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50058",
+      "dimension": "255/45 R20 105Y XL FR HECTORRA 5",
+      "brand": "MATADOR",
+      "price": 26000,
+      "designation": "255/45 R20 105Y XL FR HECTORRA 5",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50230",
+      "dimension": "185/65 R15 88H EC6",
+      "brand": "CONTINENTAL",
+      "price": 13700,
+      "designation": "185/65 R15 88H EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50231",
+      "dimension": "185/65 R15 88H UC",
+      "brand": "CONTINENTAL",
+      "price": 13700,
+      "designation": "185/65 R15 88H UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50232",
+      "dimension": "205/55 R16 91H EC6",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "205/55 R16 91H EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50235",
+      "dimension": "195/65 R15 95H XL EC6",
+      "brand": "CONTINENTAL",
+      "price": 13900,
+      "designation": "195/65 R15 95H XL EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50238",
+      "dimension": "195/55 R16 87H FR UC",
+      "brand": "CONTINENTAL",
+      "price": 15200,
+      "designation": "195/55 R16 87H FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50239",
+      "dimension": "195/55 R16 91H XL EC5",
+      "brand": "CONTINENTAL",
+      "price": 15200,
+      "designation": "195/55 R16 91H XL EC5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50240",
+      "dimension": "155/70 R13 75T EC6",
+      "brand": "CONTINENTAL",
+      "price": 10680,
+      "designation": "155/70 R13 75T EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50241",
+      "dimension": "265/70 R15 112T FR CCATR",
+      "brand": "CONTINENTAL",
+      "price": 25000,
+      "designation": "265/70 R15 112T FR CCATR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50242",
+      "dimension": "175/65 R14 82T UC",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "175/65 R14 82T UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50243",
+      "dimension": "175/70 R13 82T EC6",
+      "brand": "CONTINENTAL",
+      "price": 11700,
+      "designation": "175/70 R13 82T EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50244",
+      "dimension": "255/60 R18 112H XL CCUHP",
+      "brand": "CONTINENTAL",
+      "price": 24000.01,
+      "designation": "255/60 R18 112H XL CCUHP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50245",
+      "dimension": "185/60 R15 84T UC",
+      "brand": "CONTINENTAL",
+      "price": 13500,
+      "designation": "185/60 R15 84T UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50246",
+      "dimension": "185/65 R14 86T UC",
+      "brand": "CONTINENTAL",
+      "price": 11850,
+      "designation": "185/65 R14 86T UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50247",
+      "dimension": "225/45 R17 91V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "225/45 R17 91V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50248",
+      "dimension": "165/65 R14 79T C-L2",
+      "brand": "SEMPERIT",
+      "price": 10700.01,
+      "designation": "165/65 R14 79T C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50249",
+      "dimension": "185/60 R14 82H UC",
+      "brand": "CONTINENTAL",
+      "price": 11500.01,
+      "designation": "185/60 R14 82H UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50250",
+      "dimension": "215/55 R16 93V S-L3",
+      "brand": "SEMPERIT",
+      "price": 18700.01,
+      "designation": "215/55 R16 93V S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50251",
+      "dimension": "225/40 R18 92Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 17500,
+      "designation": "225/40 R18 92Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50252",
+      "dimension": "145/70 R13 71 T EC3 CONTIECOCONTACT3",
+      "brand": "CONTINENTAL",
+      "price": 10480,
+      "designation": "145/70 R13 71 T EC3 CONTIECOCONTACT3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50253",
+      "dimension": "165/70 R14 81T UC",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "165/70 R14 81T UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50254",
+      "dimension": "215/65 R16 98H S-L3",
+      "brand": "SEMPERIT",
+      "price": 16000,
+      "designation": "215/65 R16 98H S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50256",
+      "dimension": "195/55 R15 85 H UC ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 14500,
+      "designation": "195/55 R15 85 H UC ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50257",
+      "dimension": "185/55 R15 82H UC",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "185/55 R15 82H UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50259",
+      "dimension": "165/60 R14 75H C-L2",
+      "brand": "SEMPERIT",
+      "price": 12200,
+      "designation": "165/60 R14 75H C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50260",
+      "dimension": "245/50 R18 104H XL PremiumContact 6 MO-V",
+      "brand": "CONTINENTAL",
+      "price": 29500.01,
+      "designation": "245/50 R18 104H XL PremiumContact 6 MO-V",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50271",
+      "dimension": "265/30 ZR20 94 Y XL FR SPORTCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 39600,
+      "designation": "265/30 ZR20 94 Y XL FR SPORTCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50273",
+      "dimension": "195/60 R16 89 V S-L3",
+      "brand": "SEMPERIT",
+      "price": 19400,
+      "designation": "195/60 R16 89 V S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50276",
+      "dimension": "225/50 R18 99 W XL FR HECTORRA 5",
+      "brand": "MATADOR",
+      "price": 21000,
+      "designation": "225/50 R18 99 W XL FR HECTORRA 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50294",
+      "dimension": "225/55 R19 99V FR GRAB CROSS",
+      "brand": "GENERAL TYRES",
+      "price": 21800,
+      "designation": "225/55 R19 99V FR GRAB CROSS",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50295",
+      "dimension": "235/55 R19 105 V XL FR HECYORRA 5",
+      "brand": "MATADOR",
+      "price": 17900.01,
+      "designation": "235/55 R19 105 V XL FR HECYORRA 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50296",
+      "dimension": "225/40 R18 92Y XL FR  ContiSportContact 5",
+      "brand": "CONTINENTAL",
+      "price": 17500,
+      "designation": "225/40 R18 92Y XL FR  ContiSportContact 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50297",
+      "dimension": "225/40 ZR19 93Y XL FR ContiSportContact 5P MO",
+      "brand": "CONTINENTAL",
+      "price": 25000,
+      "designation": "225/40 ZR19 93Y XL FR ContiSportContact 5P MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50298",
+      "dimension": "225/40 R20 94Y XL FR PREMIUMCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 32000.01,
+      "designation": "225/40 R20 94Y XL FR PREMIUMCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50299",
+      "dimension": "245/45 R17 99Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 23300,
+      "designation": "245/45 R17 99Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50302",
+      "dimension": "245/40 R19 98Y XL FR SportContact 6 RO1",
+      "brand": "CONTINENTAL",
+      "price": 24500,
+      "designation": "245/40 R19 98Y XL FR SportContact 6 RO1",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50304",
+      "dimension": "275/40 ZR20 106Y XL FR SC7 SPORTCONTACT",
+      "brand": "CONTINENTAL",
+      "price": 28000,
+      "designation": "275/40 ZR20 106Y XL FR SC7 SPORTCONTACT",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50310",
+      "dimension": "225/50 R17 98 V",
+      "brand": "SEMPERIT",
+      "price": 19400,
+      "designation": "225/50 R17 98 V",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50311",
+      "dimension": "255/35 R18 94 Y XL FR PREMIUMCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 23200,
+      "designation": "255/35 R18 94 Y XL FR PREMIUMCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50312",
+      "dimension": "235/35 ZR19 91Y XL FR SportContact 7 MO1",
+      "brand": "CONTINENTAL",
+      "price": 19900,
+      "designation": "235/35 ZR19 91Y XL FR SportContact 7 MO1",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50313",
+      "dimension": "265/35 R18 97Y XL FR SC3 MO CONTISPORTCONTACT 3",
+      "brand": "CONTINENTAL",
+      "price": 24600,
+      "designation": "265/35 R18 97Y XL FR SC3 MO CONTISPORTCONTACT 3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50314",
+      "dimension": "255/35 ZR19 96Y XL FR SPORTCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 26000,
+      "designation": "255/35 ZR19 96Y XL FR SPORTCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50315",
+      "dimension": "255/35 ZR20 97Y XL FR SPORTCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 25500,
+      "designation": "255/35 ZR20 97Y XL FR SPORTCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50316",
+      "dimension": "235/40 R19 96W XL FR  UltraContact",
+      "brand": "CONTINENTAL",
+      "price": 28200,
+      "designation": "235/40 R19 96W XL FR  UltraContact",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50317",
+      "dimension": "235/45 R19 99V XL FR UltraContact",
+      "brand": "CONTINENTAL",
+      "price": 29950,
+      "designation": "235/45 R19 99V XL FR UltraContact",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50318",
+      "dimension": "235/50 R19 99V PREMIUMCONTACT 6 VOL",
+      "brand": "CONTINENTAL",
+      "price": 25200,
+      "designation": "235/50 R19 99V PREMIUMCONTACT 6 VOL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50319",
+      "dimension": "195/55 R20 95 H XL FR ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 19000.01,
+      "designation": "195/55 R20 95 H XL FR ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50320",
+      "dimension": "165/70 R13 79T EC3",
+      "brand": "CONTINENTAL",
+      "price": 10700.01,
+      "designation": "165/70 R13 79T EC3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50321",
+      "dimension": "205/65 R15 94V S-L3",
+      "brand": "SEMPERIT",
+      "price": 15000,
+      "designation": "205/65 R15 94V S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50322",
+      "dimension": "195/50 R15 82H UC",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "195/50 R15 82H UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50323",
+      "dimension": "185/70 R14 88H C-L2",
+      "brand": "SEMPERIT",
+      "price": 12900.01,
+      "designation": "185/70 R14 88H C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50362",
+      "dimension": "215/55 R17 94V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 16700,
+      "designation": "215/55 R17 94V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50364",
+      "dimension": "205/55 R16 91V PC7 PREMIUMCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "205/55 R16 91V PC7 PREMIUMCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50365",
+      "dimension": "215/45 R16 86H FR UC",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "215/45 R16 86H FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50366",
+      "dimension": "195/65 R15 95H XL UC ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 13900,
+      "designation": "195/65 R15 95H XL UC ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50367",
+      "dimension": "195/55 R16 87H EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 15200,
+      "designation": "195/55 R16 87H EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50368",
+      "dimension": "175/65 R14 86T XL EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "175/65 R14 86T XL EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50369",
+      "dimension": "215/60 R17 96H FR UC",
+      "brand": "CONTINENTAL",
+      "price": 17500,
+      "designation": "215/60 R17 96H FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50370",
+      "dimension": "195/50 R16 84V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "195/50 R16 84V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50371",
+      "dimension": "205/50 R17 93Y XL FR UC",
+      "brand": "CONTINENTAL",
+      "price": 16200,
+      "designation": "205/50 R17 93Y XL FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50372",
+      "dimension": "225/50 R17 94V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 19400,
+      "designation": "225/50 R17 94V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50373",
+      "dimension": "215/45 R17 87V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "215/45 R17 87V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50374",
+      "dimension": "215/40 R17 87 Y XL FR UC",
+      "brand": "CONTINENTAL",
+      "price": 17700,
+      "designation": "215/40 R17 87 Y XL FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50375",
+      "dimension": "205/55 R17 95V XL FR UC",
+      "brand": "CONTINENTAL",
+      "price": 16300,
+      "designation": "205/55 R17 95V XL FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50376",
+      "dimension": "175/80 R14 88T C-L2",
+      "brand": "SEMPERIT",
+      "price": 12700,
+      "designation": "175/80 R14 88T C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50377",
+      "dimension": "205/65 R16 95H EC6",
+      "brand": "CONTINENTAL",
+      "price": 17000,
+      "designation": "205/65 R16 95H EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50378",
+      "dimension": "265/65 R17 112H FR CCHT ROUTE",
+      "brand": "CONTINENTAL",
+      "price": 26300,
+      "designation": "265/65 R17 112H FR CCHT ROUTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50379",
+      "dimension": "225/55 R18 102 Y XL FR EC 6Q MO",
+      "brand": "CONTINENTAL",
+      "price": 21500.01,
+      "designation": "225/55 R18 102 Y XL FR EC 6Q MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50381",
+      "dimension": "215/50 R17 95W XL FR SC5",
+      "brand": "CONTINENTAL",
+      "price": 16700,
+      "designation": "215/50 R17 95W XL FR SC5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50383",
+      "dimension": "175/70 R14 84T C-L2",
+      "brand": "SEMPERIT",
+      "price": 12900.01,
+      "designation": "175/70 R14 84T C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50384",
+      "dimension": "225/65 R17 102 H FR UC",
+      "brand": "CONTINENTAL",
+      "price": 18900,
+      "designation": "225/65 R17 102 H FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50385",
+      "dimension": "235/55 R18 100V EC6",
+      "brand": "CONTINENTAL",
+      "price": 21000,
+      "designation": "235/55 R18 100V EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50386",
+      "dimension": "235/35 R19 91Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 19900,
+      "designation": "235/35 R19 91Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50387",
+      "dimension": "235/40 R18 91Y FR PC6",
+      "brand": "CONTINENTAL",
+      "price": 24000,
+      "designation": "235/40 R18 91Y FR PC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50388",
+      "dimension": "155/65 R14 75T C-L2",
+      "brand": "SEMPERIT",
+      "price": 12000,
+      "designation": "155/65 R14 75T C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50389",
+      "dimension": "245/65 R17 111H XL FR CCHT",
+      "brand": "CONTINENTAL",
+      "price": 24000,
+      "designation": "245/65 R17 111H XL FR CCHT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50390",
+      "dimension": "235/55 R17 103W XL FR PC6",
+      "brand": "CONTINENTAL",
+      "price": 21000,
+      "designation": "235/55 R17 103W XL FR PC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50391",
+      "dimension": "205/55 R16 91H FR UC ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "205/55 R16 91H FR UC ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50392",
+      "dimension": "225/60 R17 99H  FR UC",
+      "brand": "CONTINENTAL",
+      "price": 20800,
+      "designation": "225/60 R17 99H  FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50393",
+      "dimension": "225/55 R17 101Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 18000,
+      "designation": "225/55 R17 101Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50395",
+      "dimension": "235/45 R18 94V FR PC6",
+      "brand": "CONTINENTAL",
+      "price": 25000,
+      "designation": "235/45 R18 94V FR PC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50396",
+      "dimension": "225/45 R18 95Y XL FR PC7",
+      "brand": "CONTINENTAL",
+      "price": 23000,
+      "designation": "225/45 R18 95Y XL FR PC7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50397",
+      "dimension": "255/40 R19 100W XL FR SC5 VOL",
+      "brand": "CONTINENTAL",
+      "price": 26600,
+      "designation": "255/40 R19 100W XL FR SC5 VOL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50398",
+      "dimension": "225/55 R16 95Y EC5",
+      "brand": "CONTINENTAL",
+      "price": 21000,
+      "designation": "225/55 R16 95Y EC5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50399",
+      "dimension": "195/60 R15 88H UC",
+      "brand": "CONTINENTAL",
+      "price": 15000,
+      "designation": "195/60 R15 88H UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50400",
+      "dimension": "255/50 R19 103T EC6Q",
+      "brand": "CONTINENTAL",
+      "price": 26000,
+      "designation": "255/50 R19 103T EC6Q",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50401",
+      "dimension": "275/40 R19 105Y XL FR EC6Q *MO",
+      "brand": "CONTINENTAL",
+      "price": 27400,
+      "designation": "275/40 R19 105Y XL FR EC6Q *MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50402",
+      "dimension": "235/60 R18 103 V FR UC",
+      "brand": "CONTINENTAL",
+      "price": 24000,
+      "designation": "235/60 R18 103 V FR UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50403",
+      "dimension": "155/80 R13 79T C-L2",
+      "brand": "SEMPERIT",
+      "price": 9950,
+      "designation": "155/80 R13 79T C-L2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50405",
+      "dimension": "155/70 R14 77T UC",
+      "brand": "CONTINENTAL",
+      "price": 12500,
+      "designation": "155/70 R14 77T UC",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50408",
+      "dimension": "205/80 R16 104 H CROSSCONTACT ATR ROUTE",
+      "brand": "CONTINENTAL",
+      "price": 21600,
+      "designation": "205/80 R16 104 H CROSSCONTACT ATR ROUTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50409",
+      "dimension": "205/80 R16 104 T CONTI CTROSS CONTACT AT MIXTE",
+      "brand": "CONTINENTAL",
+      "price": 30400,
+      "designation": "205/80 R16 104 T CONTI CTROSS CONTACT AT MIXTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50410",
+      "dimension": "235/45 R17 94Y FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 18000,
+      "designation": "235/45 R17 94Y FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50413",
+      "dimension": "255/65 R16 109H FR CCHT",
+      "brand": "CONTINENTAL",
+      "price": 23000,
+      "designation": "255/65 R16 109H FR CCHT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50415",
+      "dimension": "225/60 R17 99Y EC6 AO EcoContact 6",
+      "brand": "CONTINENTAL",
+      "price": 20800,
+      "designation": "225/60 R17 99Y EC6 AO EcoContact 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50416",
+      "dimension": "285/65 R17 116T FR CCHT",
+      "brand": "CONTINENTAL",
+      "price": 29300,
+      "designation": "285/65 R17 116T FR CCHT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50418",
+      "dimension": "265/50 R19 110Y XL FR PC7",
+      "brand": "CONTINENTAL",
+      "price": 27000.01,
+      "designation": "265/50 R19 110Y XL FR PC7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50421",
+      "dimension": "255/35 ZR19 96Y XL FR SC6*",
+      "brand": "CONTINENTAL",
+      "price": 26000,
+      "designation": "255/35 ZR19 96Y XL FR SC6*",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50422",
+      "dimension": "315/35 ZR20 (110Y) XL FR SC7",
+      "brand": "CONTINENTAL",
+      "price": 39701.19,
+      "designation": "315/35 ZR20 (110Y) XL FR SC7",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50423",
+      "dimension": "285/30 ZR19 (98Y) XL FR SC7",
+      "brand": "CONTINENTAL",
+      "price": 35900,
+      "designation": "285/30 ZR19 (98Y) XL FR SC7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50424",
+      "dimension": "275/35 R19 100Y XL EC6 MO",
+      "brand": "CONTINENTAL",
+      "price": 31700,
+      "designation": "275/35 R19 100Y XL EC6 MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50428",
+      "dimension": "205/60 R16 92H S-L3",
+      "brand": "SEMPERIT",
+      "price": 16500.01,
+      "designation": "205/60 R16 92H S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50429",
+      "dimension": "255/35 ZR19 96Y XL FR EXC SP02",
+      "brand": "CONTINENTAL",
+      "price": 26000,
+      "designation": "255/35 ZR19 96Y XL FR EXC SP02",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50430",
+      "dimension": "245/70 R16 111H XL FR CCHT CROSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 27000,
+      "designation": "245/70 R16 111H XL FR CCHT CROSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50431",
+      "dimension": "175/65 R14 82 H EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "175/65 R14 82 H EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50432",
+      "dimension": "275/40 R20 106Y XL FR S-L3 SPEED-LIFE 3",
+      "brand": "SEMPERIT",
+      "price": 28000,
+      "designation": "275/40 R20 106Y XL FR S-L3 SPEED-LIFE 3",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50433",
+      "dimension": "235/65 R17 104V PC5 CONTIPREMIUMCONT ACT5",
+      "brand": "CONTINENTAL",
+      "price": 21800,
+      "designation": "235/65 R17 104V PC5 CONTIPREMIUMCONT ACT5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50434",
+      "dimension": "235/60 R18 103 W FR SC5 NO CONTISORTCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 24000,
+      "designation": "235/60 R18 103 W FR SC5 NO CONTISORTCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50435",
+      "dimension": "205/50 R17 93V XL EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 16200,
+      "designation": "205/50 R17 93V XL EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50436",
+      "dimension": "255/65 R17 110T FR CCHT CROSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 24800,
+      "designation": "255/65 R17 110T FR CCHT CROSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50437",
+      "dimension": "235/65 R18 106W SC5 SUV CONTISPORTCONTAC5",
+      "brand": "CONTINENTAL",
+      "price": 29100,
+      "designation": "235/65 R18 106W SC5 SUV CONTISPORTCONTAC5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50438",
+      "dimension": "215/55 R17 98V XL EC6 EcoCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 16700,
+      "designation": "215/55 R17 98V XL EC6 EcoCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50439",
+      "dimension": "175/65 R15 84H S-L3 SPEED-LIFE 3",
+      "brand": "SEMPERIT",
+      "price": 13400,
+      "designation": "175/65 R15 84H S-L3 SPEED-LIFE 3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50440",
+      "dimension": "215/60 R16 95V FR UC ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 18600,
+      "designation": "215/60 R16 95V FR UC ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50441",
+      "dimension": "255/45 R20 105Y XL FR SC7* SPORT CONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 32000.01,
+      "designation": "255/45 R20 105Y XL FR SC7* SPORT CONTACT 7",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50442",
+      "dimension": "205/45 ZR16 87 W XL FR EXC SP 02 EXTREMECONTACT 02",
+      "brand": "CONTINENTAL",
+      "price": 17900.01,
+      "designation": "205/45 ZR16 87 W XL FR EXC SP 02 EXTREMECONTACT 02",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50443",
+      "dimension": "215/80 R15 112/109 CROSS CONTACT ATR",
+      "brand": "CONTINENTAL",
+      "price": 34200.009999999995,
+      "designation": "215/80 R15 112/109 CROSS CONTACT ATR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50444",
+      "dimension": "165/70 R14 85 T ECO CONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "165/70 R14 85 T ECO CONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50445",
+      "dimension": "185/70 R14 88 T ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 12900.01,
+      "designation": "185/70 R14 88 T ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50447",
+      "dimension": "165/65 R14 79 T ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 10700.01,
+      "designation": "165/65 R14 79 T ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50448",
+      "dimension": "165/65 R14 79 T CONTIECOCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 10700.01,
+      "designation": "165/65 R14 79 T CONTIECOCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50449",
+      "dimension": "175/65 R15 84 H ECO CONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 13400,
+      "designation": "175/65 R15 84 H ECO CONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50452",
+      "dimension": "175/65 R15 84 H ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 13400,
+      "designation": "175/65 R15 84 H ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50453",
+      "dimension": "175/70 R14 84 T ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 12900.01,
+      "designation": "175/70 R14 84 T ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50454",
+      "dimension": "155/65 R14 75 T ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 12000,
+      "designation": "155/65 R14 75 T ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50455",
+      "dimension": "155/80 R13 79 T ECO CONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 9950,
+      "designation": "155/80 R13 79 T ECO CONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50456",
+      "dimension": "205/65 R15 94 H ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 15000,
+      "designation": "205/65 R15 94 H ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50457",
+      "dimension": "195/65 R16 92 V ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 23000,
+      "designation": "195/65 R16 92 V ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50458",
+      "dimension": "215/65 R15 96H CONTIPREMIUMCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 18500,
+      "designation": "215/65 R15 96H CONTIPREMIUMCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50459",
+      "dimension": "215/65 R16 98H CONTICROSSCONTACT LX 2",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "215/65 R16 98H CONTICROSSCONTACT LX 2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50460",
+      "dimension": "215/65 R16 102H ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "215/65 R16 102H ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50461",
+      "dimension": "235/65 R17 104W ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 21800,
+      "designation": "235/65 R17 104W ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50462",
+      "dimension": "225/55 R17 97VCONTIPREMIUMCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "225/55 R17 97VCONTIPREMIUMCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50463",
+      "dimension": "225/55 R17 101W ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "225/55 R17 101W ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50464",
+      "dimension": "225/55 R18 102 Y ECO CONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 21500.01,
+      "designation": "225/55 R18 102 Y ECO CONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50465",
+      "dimension": "205/45 R16 83W PREMIUMCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 17900.01,
+      "designation": "205/45 R16 83W PREMIUMCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50466",
+      "dimension": "205/45 ZR17 88W EXTREMECONTACT SPORT 02",
+      "brand": "CONTINENTAL",
+      "price": 20000,
+      "designation": "205/45 ZR17 88W EXTREMECONTACT SPORT 02",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50467",
+      "dimension": "235/45R17 94Y PREMIUMCONTACT 7",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "235/45R17 94Y PREMIUMCONTACT 7",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50468",
+      "dimension": "225/45R17 91V CONTIECOCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "225/45R17 91V CONTIECOCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50469",
+      "dimension": "225/40 R18 92W ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 17500,
+      "designation": "225/40 R18 92W ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50470",
+      "dimension": "235/40R18 95Y ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 24000,
+      "designation": "235/40R18 95Y ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50471",
+      "dimension": "245/40ZR17 91W EXTREMECONTACT SPORT 02",
+      "brand": "CONTINENTAL",
+      "price": 25000,
+      "designation": "245/40ZR17 91W EXTREMECONTACT SPORT 02",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50472",
+      "dimension": "175/80 R14 88T ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 12700,
+      "designation": "175/80 R14 88T ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50473",
+      "dimension": "235/35 R19 91Y CONTISPORTCONTACT 5P",
+      "brand": "CONTINENTAL",
+      "price": 19900,
+      "designation": "235/35 R19 91Y CONTISPORTCONTACT 5P",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50474",
+      "dimension": "315/35 ZR20 110Y EXTREMECONTACT SPORT 02",
+      "brand": "CONTINENTAL",
+      "price": 39700,
+      "designation": "315/35 ZR20 110Y EXTREMECONTACT SPORT 02",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50475",
+      "dimension": "275/65 R17 115H CONTICROSSCONTACT LX 2",
+      "brand": "CONTINENTAL",
+      "price": 29000.01,
+      "designation": "275/65 R17 115H CONTICROSSCONTACT LX 2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50476",
+      "dimension": "165/60 R14 75H ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 12200,
+      "designation": "165/60 R14 75H ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50477",
+      "dimension": "205/55 R15 88V ULTRACONTACT UC6",
+      "brand": "CONTINENTAL",
+      "price": 24600,
+      "designation": "205/55 R15 88V ULTRACONTACT UC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50478",
+      "dimension": "205/55 R17 91W ECO CONTACT6",
+      "brand": "CONTINENTAL",
+      "price": 16300,
+      "designation": "205/55 R17 91W ECO CONTACT6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50479",
+      "dimension": "215/55 R16 93V ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 18700.01,
+      "designation": "215/55 R16 93V ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50480",
+      "dimension": "185/55 R15 82T CONTIPREMIUMCONTACT 2",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "185/55 R15 82T CONTIPREMIUMCONTACT 2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50481",
+      "dimension": "195/55 R16 91V ULTRA CONTACT",
+      "brand": "CONTINENTAL",
+      "price": 15200,
+      "designation": "195/55 R16 91V ULTRA CONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50482",
+      "dimension": "245/65 R17 111V XL FR  GRABBER GT +",
+      "brand": "GENERAL TYRES",
+      "price": 22000,
+      "designation": "245/65 R17 111V XL FR  GRABBER GT +",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50483",
+      "dimension": "205/45 R17 88 W XL FR PC6 PREMIUMCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 20000,
+      "designation": "205/45 R17 88 W XL FR PC6 PREMIUMCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50484",
+      "dimension": "265/65 R17 112H FR CCATR  CROSSCONTACT ATR MIXTE",
+      "brand": "CONTINENTAL",
+      "price": 30150,
+      "designation": "265/65 R17 112H FR CCATR  CROSSCONTACT ATR MIXTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50485",
+      "dimension": "225/45 R17 91V FR EC5 AO CONTIECOCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "225/45 R17 91V FR EC5 AO CONTIECOCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50486",
+      "dimension": "215/60 R16 95V EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 18600,
+      "designation": "215/60 R16 95V EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50487",
+      "dimension": "185/55 R15 82H CONTIECOCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "185/55 R15 82H CONTIECOCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50488",
+      "dimension": "265/70 R16 112H FR CCHT CROSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 35900.009999999995,
+      "designation": "265/70 R16 112H FR CCHT CROSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50489",
+      "dimension": "175/65 R14 82 T CONTIECOCONTACT 5",
+      "brand": "CONTINENTAL",
+      "price": 10900,
+      "designation": "175/65 R14 82 T CONTIECOCONTACT 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50490",
+      "dimension": "195/65 R15 91V EC6",
+      "brand": "CONTINENTAL",
+      "price": 13900,
+      "designation": "195/65 R15 91V EC6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50491",
+      "dimension": "225/65 R17 102T CONTICROSSCONTACT LX",
+      "brand": "CONTINENTAL",
+      "price": 18900,
+      "designation": "225/65 R17 102T CONTICROSSCONTACT LX",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50493",
+      "dimension": "205/60 R16 92H FR  ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 16500.01,
+      "designation": "205/60 R16 92H FR  ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50494",
+      "dimension": "215/60 R16 95 H ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 18600,
+      "designation": "215/60 R16 95 H ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50495",
+      "dimension": "205/55 R16 91V EC6 ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "205/55 R16 91V EC6 ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50496",
+      "dimension": "225/55 R17 97 V FR ECOCONTACT 7 S (+)",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "225/55 R17 97 V FR ECOCONTACT 7 S (+)",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50497",
+      "dimension": "225/55 R18 98V FR CCHT COSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 21500.01,
+      "designation": "225/55 R18 98V FR CCHT COSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50498",
+      "dimension": "235/55 R18 100V ECOCONTACT 6 AO",
+      "brand": "CONTINENTAL",
+      "price": 21000,
+      "designation": "235/55 R18 100V ECOCONTACT 6 AO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50499",
+      "dimension": "255/55 R18 109V XL FR  CrossContact ATR",
+      "brand": "CONTINENTAL",
+      "price": 25000,
+      "designation": "255/55 R18 109V XL FR  CrossContact ATR",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50500",
+      "dimension": "145/70 R13 71 T",
+      "brand": "IRIS/ECORIS",
+      "price": 5400.01,
+      "designation": "145/70 R13 71 T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50501",
+      "dimension": "155/70 R13 75T",
+      "brand": "IRIS/ECORIS",
+      "price": 6000,
+      "designation": "155/70 R13 75T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50502",
+      "dimension": "155/80 R13  79T",
+      "brand": "IRIS/ECORIS",
+      "price": 6100,
+      "designation": "155/80 R13  79T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50503",
+      "dimension": "165/60 R14  75H",
+      "brand": "IRIS/ECORIS",
+      "price": 6600,
+      "designation": "165/60 R14  75H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50504",
+      "dimension": "165/70 R13   79T",
+      "brand": "IRIS/ECORIS",
+      "price": 6300,
+      "designation": "165/70 R13   79T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50505",
+      "dimension": "165/70 R14   81T",
+      "brand": "IRIS/ECORIS",
+      "price": 6700,
+      "designation": "165/70 R14   81T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50506",
+      "dimension": "165/80 R14  85T",
+      "brand": "IRIS/ECORIS",
+      "price": 6500.01,
+      "designation": "165/80 R14  85T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50507",
+      "dimension": "175/50 R15 75 H",
+      "brand": "IRIS/ECORIS",
+      "price": 7700,
+      "designation": "175/50 R15 75 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50508",
+      "dimension": "175/65 R14   86T XL",
+      "brand": "IRIS/ECORIS",
+      "price": 7200,
+      "designation": "175/65 R14   86T XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50509",
+      "dimension": "175/65 R15  88H XL",
+      "brand": "IRIS/ECORIS",
+      "price": 7100,
+      "designation": "175/65 R15  88H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50510",
+      "dimension": "175/70 R13  82 T",
+      "brand": "IRIS/ECORIS",
+      "price": 6600,
+      "designation": "175/70 R13  82 T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50511",
+      "dimension": "175/70 R14   88 T XL",
+      "brand": "IRIS/ECORIS",
+      "price": 6700,
+      "designation": "175/70 R14   88 T XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50512",
+      "dimension": "175/80 R14  88 T",
+      "brand": "IRIS/ECORIS",
+      "price": 7000,
+      "designation": "175/80 R14  88 T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50513",
+      "dimension": "185/55 R15  86 V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 8700.01,
+      "designation": "185/55 R15  86 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50514",
+      "dimension": "185/60 R14  82 H",
+      "brand": "IRIS/ECORIS",
+      "price": 7400,
+      "designation": "185/60 R14  82 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50515",
+      "dimension": "185/60 R15  88 H XL",
+      "brand": "IRIS/ECORIS",
+      "price": 7200,
+      "designation": "185/60 R15  88 H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50516",
+      "dimension": "185/65 R14  86 H",
+      "brand": "IRIS/ECORIS",
+      "price": 7000,
+      "designation": "185/65 R14  86 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50517",
+      "dimension": "185/65 R15  92H XL",
+      "brand": "IRIS/ECORIS",
+      "price": 8600,
+      "designation": "185/65 R15  92H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50518",
+      "dimension": "185/70 R14  88T",
+      "brand": "IRIS/ECORIS",
+      "price": 7600.01,
+      "designation": "185/70 R14  88T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50519",
+      "dimension": "185/80 R14  91 T",
+      "brand": "IRIS/ECORIS",
+      "price": 8700.01,
+      "designation": "185/80 R14  91 T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50520",
+      "dimension": "195/55 R16  87 V",
+      "brand": "IRIS/ECORIS",
+      "price": 8200,
+      "designation": "195/55 R16  87 V",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50521",
+      "dimension": "195/65 R15  95H XL",
+      "brand": "IRIS/ECORIS",
+      "price": 9100,
+      "designation": "195/65 R15  95H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50522",
+      "dimension": "205/45 R17  88 V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 9800,
+      "designation": "205/45 R17  88 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50523",
+      "dimension": "205/50 R17  93 V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10200,
+      "designation": "205/50 R17  93 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50524",
+      "dimension": "205/55 R16 94V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 9800,
+      "designation": "205/55 R16 94V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50525",
+      "dimension": "205/60 R16  96V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 9800,
+      "designation": "205/60 R16  96V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50526",
+      "dimension": "205/65 R15  94V",
+      "brand": "IRIS/SEFAR",
+      "price": 10200,
+      "designation": "205/65 R15  94V",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50527",
+      "dimension": "215/40 R17  87W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10300,
+      "designation": "215/40 R17  87W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50528",
+      "dimension": "215/45 R16  90V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10300,
+      "designation": "215/45 R16  90V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50529",
+      "dimension": "215/55 R16  97V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 9900,
+      "designation": "215/55 R16  97V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50530",
+      "dimension": "215/60 R16   99V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10200,
+      "designation": "215/60 R16   99V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50531",
+      "dimension": "215/60 R17  100 H XL",
+      "brand": "IRIS/AURES",
+      "price": 12500,
+      "designation": "215/60 R17  100 H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50532",
+      "dimension": "215/65 R15  96 H",
+      "brand": "IRIS/SEFAR",
+      "price": 9900,
+      "designation": "215/65 R15  96 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50533",
+      "dimension": "215/65 R16  102 V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 11100,
+      "designation": "215/65 R16  102 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50534",
+      "dimension": "225/40 R18  92W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 12900,
+      "designation": "225/40 R18  92W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50535",
+      "dimension": "225/45 R17  94 W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10900,
+      "designation": "225/45 R17  94 W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50536",
+      "dimension": "225/65 R17  102H",
+      "brand": "IRIS/AURES",
+      "price": 14200,
+      "designation": "225/65 R17  102H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50537",
+      "dimension": "245/65 R17  111 H XL",
+      "brand": "IRIS/AURES",
+      "price": 16300,
+      "designation": "245/65 R17  111 H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50538",
+      "dimension": "155/65 R13 73 T",
+      "brand": "IRIS/ECORIS",
+      "price": 5300,
+      "designation": "155/65 R13 73 T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50539",
+      "dimension": "165/65 R14 79 H",
+      "brand": "IRIS/ECORIS",
+      "price": 6100,
+      "designation": "165/65 R14 79 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50540",
+      "dimension": "195/50 R15 82 V",
+      "brand": "IRIS/SEFAR",
+      "price": 8000,
+      "designation": "195/50 R15 82 V",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50541",
+      "dimension": "235/55 R18 104 V XL",
+      "brand": "IRIS/AURES",
+      "price": 14600,
+      "designation": "235/55 R18 104 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50544",
+      "dimension": "225/55 R18",
+      "brand": "AURES/IRIS",
+      "price": 13500,
+      "designation": "225/55 R18",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50545",
+      "dimension": "195/55 R15 85V",
+      "brand": "IRIS/SEFAR",
+      "price": 9100,
+      "designation": "195/55 R15 85V",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50546",
+      "dimension": "205/45 R16 87V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 8800,
+      "designation": "205/45 R16 87V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50547",
+      "dimension": "225/60 R17 103V XL",
+      "brand": "IRIS/AURES",
+      "price": 15000,
+      "designation": "225/60 R17 103V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50548",
+      "dimension": "235/65 R17 108V XL",
+      "brand": "IRIS/AURES",
+      "price": 17100,
+      "designation": "235/65 R17 108V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50549",
+      "dimension": "235/35 R19 91W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 13500,
+      "designation": "235/35 R19 91W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50550",
+      "dimension": "255/35 R19 96W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 14000,
+      "designation": "255/35 R19 96W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50551",
+      "dimension": "265/70 R16 112H",
+      "brand": "IRIS/AURES",
+      "price": 17500,
+      "designation": "265/70 R16 112H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50552",
+      "dimension": "205/55 R17 95V XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10300,
+      "designation": "205/55 R17 95V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50553",
+      "dimension": "215/45 R17 91W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10200,
+      "designation": "215/45 R17 91W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50555",
+      "dimension": "215/50 R17 95W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10700,
+      "designation": "215/50 R17 95W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50556",
+      "dimension": "215/55 R17 98W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 10800,
+      "designation": "215/55 R17 98W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50557",
+      "dimension": "235/45 R18 98Y XL",
+      "brand": "IRIS/SPORT PASSION",
+      "price": 20700,
+      "designation": "235/45 R18 98Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50558",
+      "dimension": "225/50 R17 98W XL",
+      "brand": "IRIS",
+      "price": 13500,
+      "designation": "225/50 R17 98W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50559",
+      "dimension": "235/45 R17 97W XL",
+      "brand": "IRIS/SEFAR",
+      "price": 13800,
+      "designation": "235/45 R17 97W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50560",
+      "dimension": "235/60 R18 107 V XL",
+      "brand": "IRIS/AURES",
+      "price": 19300,
+      "designation": "235/60 R18 107 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50561",
+      "dimension": "235/65 R18 110 H XL",
+      "brand": "IRIS/AURES",
+      "price": 19600,
+      "designation": "235/65 R18 110 H XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50562",
+      "dimension": "245/45 R19 102Y XL",
+      "brand": "IRIS/SPORT PASSION",
+      "price": 22000.01,
+      "designation": "245/45 R19 102Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50563",
+      "dimension": "245/60 R18 105H",
+      "brand": "IRIS/AURES",
+      "price": 20400,
+      "designation": "245/60 R18 105H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50564",
+      "dimension": "255/40 R19 100Y",
+      "brand": "IRIS/SPORT PASSION",
+      "price": 23400.01,
+      "designation": "255/40 R19 100Y",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50565",
+      "dimension": "205/65 R16 95 H",
+      "brand": "IRIS/AURES",
+      "price": 12700,
+      "designation": "205/65 R16 95 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50566",
+      "dimension": "235/40 R18 95 Y XL",
+      "brand": "IRIS/SPORT PASSION",
+      "price": 20000,
+      "designation": "235/40 R18 95 Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50567",
+      "dimension": "235/55 R17 103 V XL",
+      "brand": "IRIS/AURES",
+      "price": 16300,
+      "designation": "235/55 R17 103 V XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50569",
+      "dimension": "245/70 R16 107 H",
+      "brand": "IRIS/AURES",
+      "price": 19000,
+      "designation": "245/70 R16 107 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50600",
+      "dimension": "145/70 R12 ELEGANT PT311 TL 69T",
+      "brand": "PETLAS",
+      "price": 7200,
+      "designation": "145/70 R12 ELEGANT PT311 TL 69T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50601",
+      "dimension": "145/70 R13 ELEGANT PT311 TL 71T",
+      "brand": "PETLAS",
+      "price": 7300,
+      "designation": "145/70 R13 ELEGANT PT311 TL 71T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50602",
+      "dimension": "155/80 R13 ELEGANT PT311 TL 79T",
+      "brand": "PETLAS",
+      "price": 7600,
+      "designation": "155/80 R13 ELEGANT PT311 TL 79T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50603",
+      "dimension": "185/70 R13 ELEGANT PT311 TL 86T",
+      "brand": "PETLAS",
+      "price": 10100,
+      "designation": "185/70 R13 ELEGANT PT311 TL 86T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50606",
+      "dimension": "195/60 R14 IMPERIUM PT515 TL 86H",
+      "brand": "PETLAS",
+      "price": 11400,
+      "designation": "195/60 R14 IMPERIUM PT515 TL 86H",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50608",
+      "dimension": "195/70 R15 PRIME COMFORT TL 97T XL",
+      "brand": "PETLAS",
+      "price": 12800,
+      "designation": "195/70 R15 PRIME COMFORT TL 97T XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50610",
+      "dimension": "205/60 R15 PRIME COMFORT TL 91V",
+      "brand": "PETLAS",
+      "price": 11000,
+      "designation": "205/60 R15 PRIME COMFORT TL 91V",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50611",
+      "dimension": "205/55 R15 PRIME COMFORT TL 88V",
+      "brand": "PETLAS",
+      "price": 11499.99,
+      "designation": "205/55 R15 PRIME COMFORT TL 88V",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50612",
+      "dimension": "215/40 ZR18 PRESTIGE SPORT TL 89W XL",
+      "brand": "PETLAS",
+      "price": 14200,
+      "designation": "215/40 ZR18 PRESTIGE SPORT TL 89W XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50614",
+      "dimension": "215/80 R15 EXPLERO A/T PT421 TL 102S",
+      "brand": "PETLAS",
+      "price": 20100.01,
+      "designation": "215/80 R15 EXPLERO A/T PT421 TL 102S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50615",
+      "dimension": "215/70 R15 EXPLERO A/S PT411 TL 98H",
+      "brand": "PETLAS",
+      "price": 18200,
+      "designation": "215/70 R15 EXPLERO A/S PT411 TL 98H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50616",
+      "dimension": "215/70 R16 EXPLERO A/S PT411 TL 100H",
+      "brand": "PETLAS",
+      "price": 21000,
+      "designation": "215/70 R16 EXPLERO A/S PT411 TL 100H",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50619",
+      "dimension": "215/55 R18 PRESTIGE SPORT TL 99V XL",
+      "brand": "PETLAS",
+      "price": 16200,
+      "designation": "215/55 R18 PRESTIGE SPORT TL 99V XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50620",
+      "dimension": "225/35 ZR20 PRESTIGE SPORT TL 90Y XL",
+      "brand": "PETLAS",
+      "price": 22400,
+      "designation": "225/35 ZR20 PRESTIGE SPORT TL 90Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50621",
+      "dimension": "225/70 R16 EXPLERO A/S PT411 REINFORCED TL 107T",
+      "brand": "PETLAS",
+      "price": 21350.01,
+      "designation": "225/70 R16 EXPLERO A/S PT411 REINFORCED TL 107T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50623",
+      "dimension": "235/50 ZR18 PRESTIGE SPORT TL 101Y XL",
+      "brand": "PETLAS",
+      "price": 20000,
+      "designation": "235/50 ZR18 PRESTIGE SPORT TL 101Y XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50624",
+      "dimension": "235/60 R16 PRIME COMFORT TL 100W *F*",
+      "brand": "PETLAS",
+      "price": 15300,
+      "designation": "235/60 R16 PRIME COMFORT TL 100W *F*",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50626",
+      "dimension": "235/75 R15 EXPLERO A/T PT421 TL 105T",
+      "brand": "PETLAS",
+      "price": 23000,
+      "designation": "235/75 R15 EXPLERO A/T PT421 TL 105T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50631",
+      "dimension": "245/60 R18 EXPLERO H/T PT431 TL 105H",
+      "brand": "PETLAS",
+      "price": 24800.01,
+      "designation": "245/60 R18 EXPLERO H/T PT431 TL 105H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50633",
+      "dimension": "255/40 ZR18 PRESTIGE SPORT P-RFT TL 99Y XL",
+      "brand": "PETLAS",
+      "price": 30500,
+      "designation": "255/40 ZR18 PRESTIGE SPORT P-RFT TL 99Y XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50635",
+      "dimension": "255/60 R17 EXPLERO H/T PT431 TL 106V",
+      "brand": "PETLAS",
+      "price": 22200,
+      "designation": "255/60 R17 EXPLERO H/T PT431 TL 106V",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50637",
+      "dimension": "265/35 ZR20 PRESTIGE SPORT TL 99Y XL",
+      "brand": "PETLAS",
+      "price": 25700,
+      "designation": "265/35 ZR20 PRESTIGE SPORT TL 99Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50638",
+      "dimension": "265/35 ZR21 PRESTIGE SPORT TL 101Y XL *S*",
+      "brand": "PETLAS",
+      "price": 30800,
+      "designation": "265/35 ZR21 PRESTIGE SPORT TL 101Y XL *S*",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50641",
+      "dimension": "265/40 ZR22 PRESTIGE SPORT TL 106Y XL",
+      "brand": "PETLAS",
+      "price": 34600,
+      "designation": "265/40 ZR22 PRESTIGE SPORT TL 106Y XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50642",
+      "dimension": "265/60 R18 EXPLERO H/T PT431 TL 110H",
+      "brand": "PETLAS",
+      "price": 24000.01,
+      "designation": "265/60 R18 EXPLERO H/T PT431 TL 110H",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50645",
+      "dimension": "275/30 ZR19 PRESTIGE SPORT TL 96Y XL",
+      "brand": "PETLAS",
+      "price": 27200,
+      "designation": "275/30 ZR19 PRESTIGE SPORT TL 96Y XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50646",
+      "dimension": "275/30 ZR20 PRESTIGE SPORT TL 97Y XL",
+      "brand": "PETLAS",
+      "price": 30599.99,
+      "designation": "275/30 ZR20 PRESTIGE SPORT TL 97Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50648",
+      "dimension": "275/35 ZR20 PRESTIGE SPORT TL 102Y XL",
+      "brand": "PETLAS",
+      "price": 28800,
+      "designation": "275/35 ZR20 PRESTIGE SPORT TL 102Y XL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50649",
+      "dimension": "275/40 ZR21 PRESTIGE SPORT TL 107Y XL",
+      "brand": "PETLAS",
+      "price": 34400,
+      "designation": "275/40 ZR21 PRESTIGE SPORT TL 107Y XL",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50663",
+      "dimension": "315/35 ZR21 PRESTIGE SPORT TL 111Y XL *S*",
+      "brand": "PETLAS",
+      "price": 39150,
+      "designation": "315/35 ZR21 PRESTIGE SPORT TL 111Y XL *S*",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50666",
+      "dimension": "35X12.50 R17 LT Peaklander M/T TL 121Q 10PR LRE",
+      "brand": "PETLAS",
+      "price": 46750,
+      "designation": "35X12.50 R17 LT Peaklander M/T TL 121Q 10PR LRE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50677",
+      "dimension": "LT245/75 R17 Peaklander M/T TL 121/118Q 10PR LRE",
+      "brand": "PETLAS",
+      "price": 36000,
+      "designation": "LT245/75 R17 Peaklander M/T TL 121/118Q 10PR LRE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50694",
+      "dimension": "245/45 R18 100 Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 22550,
+      "designation": "245/45 R18 100 Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50695",
+      "dimension": "245/45 R20 103Y XL FR HECTORRA 5",
+      "brand": "MATADOR",
+      "price": 26200.01,
+      "designation": "245/45 R20 103Y XL FR HECTORRA 5",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50760",
+      "dimension": "285/40 R21 109Y XL FR GRAB GT+",
+      "brand": "GENERAL TYRES",
+      "price": 22450.01,
+      "designation": "285/40 R21 109Y XL FR GRAB GT+",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50761",
+      "dimension": "295/35 R21 107 Y XL FR HECTORRA 5",
+      "brand": "MATADOR",
+      "price": 26400,
+      "designation": "295/35 R21 107 Y XL FR HECTORRA 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50762",
+      "dimension": "195/50 R15 82V ULTRACONTACT",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "195/50 R15 82V ULTRACONTACT",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50763",
+      "dimension": "215/50 R17 95V XL ECOCONTACT 6",
+      "brand": "CONTINENTAL",
+      "price": 16700,
+      "designation": "215/50 R17 95V XL ECOCONTACT 6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50764",
+      "dimension": "225/50 R17 98H XL FR ContiPremiumContact 2",
+      "brand": "CONTINENTAL",
+      "price": 19400,
+      "designation": "225/50 R17 98H XL FR ContiPremiumContact 2",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50765",
+      "dimension": "225/45 R18 91W EcoContact 6 MO",
+      "brand": "CONTINENTAL",
+      "price": 23000,
+      "designation": "225/45 R18 91W EcoContact 6 MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50766",
+      "dimension": "255/45 R19 100V FR ContiSportContact 5 SUV",
+      "brand": "CONTINENTAL",
+      "price": 28000,
+      "designation": "255/45 R19 100V FR ContiSportContact 5 SUV",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50767",
+      "dimension": "245/40 R18 97Y XL FR ContiSportContact 5 MO",
+      "brand": "CONTINENTAL",
+      "price": 21200.01,
+      "designation": "245/40 R18 97Y XL FR ContiSportContact 5 MO",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50768",
+      "dimension": "225/45 R19 92W FR  ContiSportContact 5",
+      "brand": "CONTINENTAL",
+      "price": 27300.01,
+      "designation": "225/45 R19 92W FR  ContiSportContact 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50769",
+      "dimension": "235/50 R20 104V XL FR  UltraContact",
+      "brand": "CONTINENTAL",
+      "price": 29100,
+      "designation": "235/50 R20 104V XL FR  UltraContact",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50770",
+      "dimension": "245/35 ZR19 (93Y) XL  FR SportContact 7\"",
+      "brand": "CONTINENTAL",
+      "price": 29800.01,
+      "designation": "245/35 ZR19 (93Y) XL  FR SportContact 7\"",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50771",
+      "dimension": "265/40R20 104Y XL FR  ContiSportContact 3 AO",
+      "brand": "CONTINENTAL",
+      "price": 41980,
+      "designation": "265/40R20 104Y XL FR  ContiSportContact 3 AO",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50772",
+      "dimension": "275/35 ZR21 (103Y) XL SC5P ND0",
+      "brand": "CONTINENTAL",
+      "price": 41700.009999999995,
+      "designation": "275/35 ZR21 (103Y) XL SC5P ND0",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50773",
+      "dimension": "275/60 R20 116H XL FR CCHT CROSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 45850,
+      "designation": "275/60 R20 116H XL FR CCHT CROSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50774",
+      "dimension": "285/40 R22 110Y XL FR  CrossContact LX Sport LR",
+      "brand": "CONTINENTAL",
+      "price": 49850,
+      "designation": "285/40 R22 110Y XL FR  CrossContact LX Sport LR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50778",
+      "dimension": "315/30 ZR21 (105Y) XL FR CONTISPORTCONTACT 5P ND0",
+      "brand": "CONTINENTAL",
+      "price": 54800,
+      "designation": "315/30 ZR21 (105Y) XL FR CONTISPORTCONTACT 5P ND0",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50780",
+      "dimension": "265/70 R15 112H FR  MP82 Conquerra 2",
+      "brand": "MATADOR",
+      "price": 22200,
+      "designation": "265/70 R15 112H FR  MP82 Conquerra 2",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50786",
+      "dimension": "235/65 R17 108V XL FR  GRABBER A/S 365",
+      "brand": "GENERAL TYRES",
+      "price": 20000,
+      "designation": "235/65 R17 108V XL FR  GRABBER A/S 365",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50787",
+      "dimension": "235/60 R18 107V XLGRAB AS365",
+      "brand": "GENERAL TYRES",
+      "price": 22000,
+      "designation": "235/60 R18 107V XLGRAB AS365",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50788",
+      "dimension": "285/45 R19 111Y XL FR HECTORRA 5",
+      "brand": "MATADOR",
+      "price": 22150,
+      "designation": "285/45 R19 111Y XL FR HECTORRA 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50790",
+      "dimension": "215/45 R18 93Y XL FR S-L3",
+      "brand": "SEMPERIT",
+      "price": 23000,
+      "designation": "215/45 R18 93Y XL FR S-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50792",
+      "dimension": "255/50 R20 109Y XL FR  GRAB GT+",
+      "brand": "GENERAL TYRES",
+      "price": 22500,
+      "designation": "255/50 R20 109Y XL FR  GRAB GT+",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "50794",
+      "dimension": "185/55 R15 86V XL EC6 ECOCONTACT6",
+      "brand": "CONTINENTAL",
+      "price": 13300,
+      "designation": "185/55 R15 86V XL EC6 ECOCONTACT6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50795",
+      "dimension": "205/80 R16 104H XL FR CrossContact ATR",
+      "brand": "CONTINENTAL",
+      "price": 21600,
+      "designation": "205/80 R16 104H XL FR CrossContact ATR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50796",
+      "dimension": "215/65 R16 98H ContiPremiumContact 5",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "215/65 R16 98H ContiPremiumContact 5",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "50797",
+      "dimension": "195/65 R15 91H PC2 ContiPremiumContact 2",
+      "brand": "CONTINENTAL",
+      "price": 13900,
+      "designation": "195/65 R15 91H PC2 ContiPremiumContact 2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51350",
+      "dimension": "265/70 R16 112 H/T ROUTE",
+      "brand": "CONTINENTAL",
+      "price": 35900.009999999995,
+      "designation": "265/70 R16 112 H/T ROUTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51353",
+      "dimension": "255/70 R16 111T FR CCLX2",
+      "brand": "CONTINENTAL",
+      "price": 27000,
+      "designation": "255/70 R16 111T FR CCLX2",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51354",
+      "dimension": "195/70 R15C 104/102R VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 16200.009999999998,
+      "designation": "195/70 R15C 104/102R VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51356",
+      "dimension": "185 R14C 102/100Q  VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 15000,
+      "designation": "185 R14C 102/100Q  VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51357",
+      "dimension": "205/75 R16C 110/108R VANC100 route",
+      "brand": "CONTINENTAL",
+      "price": 18000,
+      "designation": "205/75 R16C 110/108R VANC100 route",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51358",
+      "dimension": "195/75 R16C 107/105R VANC100",
+      "brand": "CONTINENTAL",
+      "price": 19900,
+      "designation": "195/75 R16C 107/105R VANC100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51359",
+      "dimension": "225/65 R16C 112/110R VANC100",
+      "brand": "CONTINENTAL",
+      "price": 20000,
+      "designation": "225/65 R16C 112/110R VANC100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51361",
+      "dimension": "235/85 R16C 114/111Q CCAT MIXTE",
+      "brand": "CONTINENTAL",
+      "price": 30000,
+      "designation": "235/85 R16C 114/111Q CCAT MIXTE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51362",
+      "dimension": "185/75 R16C 104/102R VC U",
+      "brand": "CONTINENTAL",
+      "price": 19700,
+      "designation": "185/75 R16C 104/102R VC U",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51363",
+      "dimension": "225/75 R16C 121/120R V-L3",
+      "brand": "SEMPERIT",
+      "price": 25600,
+      "designation": "225/75 R16C 121/120R V-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51364",
+      "dimension": "205/65 R16C 103/101H VANC100",
+      "brand": "CONTINENTAL",
+      "price": 21300,
+      "designation": "205/65 R16C 103/101H VANC100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51365",
+      "dimension": "215/75 R16C 116/114R V-L3",
+      "brand": "SEMPERIT",
+      "price": 23300,
+      "designation": "215/75 R16C 116/114R V-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51366",
+      "dimension": "205/75R16 C 110/108 R VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 22700,
+      "designation": "205/75R16 C 110/108 R VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51367",
+      "dimension": "175/65 R14C 90/88T VANC100",
+      "brand": "CONTINENTAL",
+      "price": 15000,
+      "designation": "175/65 R14C 90/88T VANC100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51368",
+      "dimension": "235/65 R16C 115/113R V-L3",
+      "brand": "SEMPERIT",
+      "price": 24300,
+      "designation": "235/65 R16C 115/113R V-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51369",
+      "dimension": "205R14C 109/107P VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 20000,
+      "designation": "205R14C 109/107P VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51370",
+      "dimension": "195/65 R16 C104/102T VANC100 PR8",
+      "brand": "CONTINENTAL",
+      "price": 18500,
+      "designation": "195/65 R16 C104/102T VANC100 PR8",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51371",
+      "dimension": "205/70 R15C 106/104R V-L3",
+      "brand": "SEMPERIT",
+      "price": 17000,
+      "designation": "205/70 R15C 106/104R V-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51372",
+      "dimension": "215/70 R15C 109/107S VC U",
+      "brand": "CONTINENTAL",
+      "price": 17000,
+      "designation": "215/70 R15C 109/107S VC U",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51373",
+      "dimension": "215/70 R15C 109/107S VANC100 CONTIVANCONTACT 100 PR08",
+      "brand": "CONTINENTAL",
+      "price": 17000,
+      "designation": "215/70 R15C 109/107S VANC100 CONTIVANCONTACT 100 PR08",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51374",
+      "dimension": "195 R14C 106/104R V-L3",
+      "brand": "SEMPERIT",
+      "price": 16000,
+      "designation": "195 R14C 106/104R V-L3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51375",
+      "dimension": "750 R16 121/120L TT LSR+3PMSF EU LRF 12PR ROUTE",
+      "brand": "CONTINENTAL",
+      "price": 49000,
+      "designation": "750 R16 121/120L TT LSR+3PMSF EU LRF 12PR ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51376",
+      "dimension": "700 R16 117/116 L TT CHS 3 CONTI HYBRID LS3 EU LRF 12PR M+S 3PMSF",
+      "brand": "CONTINENTAL",
+      "price": 43300,
+      "designation": "700 R16 117/116 L TT CHS 3 CONTI HYBRID LS3 EU LRF 12PR M+S 3PMSF",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51377",
+      "dimension": "215 R14C 112/110P VAN CAP VANCONTACT AP 8PR",
+      "brand": "CONTINENTAL",
+      "price": 23100,
+      "designation": "215 R14C 112/110P VAN CAP VANCONTACT AP 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51378",
+      "dimension": "225/70 R15C  112/110R VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 22900,
+      "designation": "225/70 R15C  112/110R VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51379",
+      "dimension": "165/70 R14C 89/87R VANC100 ContiVanContact 100 PR6",
+      "brand": "CONTINENTAL",
+      "price": 14700,
+      "designation": "165/70 R14C 89/87R VANC100 ContiVanContact 100 PR6",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51380",
+      "dimension": "195 R15C 106/104 S CONTI VAN CONTACT 100",
+      "brand": "CONTINENTAL",
+      "price": 24900,
+      "designation": "195 R15C 106/104 S CONTI VAN CONTACT 100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51381",
+      "dimension": "225/75 R16C 118/116 R VAN CONTACT 100",
+      "brand": "CONTINENTAL",
+      "price": 25600,
+      "designation": "225/75 R16C 118/116 R VAN CONTACT 100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51382",
+      "dimension": "235/65 R16C 121/119 R VANCAP",
+      "brand": "CONTINENTAL",
+      "price": 24300,
+      "designation": "235/65 R16C 121/119 R VANCAP",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51383",
+      "dimension": "750 R16C 116/114 N HSO+SAND SABLE",
+      "brand": "CONTINENTAL",
+      "price": 49800,
+      "designation": "750 R16C 116/114 N HSO+SAND SABLE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51384",
+      "dimension": "215/75 R16C 116/114 R VAN CONTACT 100",
+      "brand": "CONTINENTAL",
+      "price": 23300,
+      "designation": "215/75 R16C 116/114 R VAN CONTACT 100",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51385",
+      "dimension": "215/70 R15 109/107S VAN-LIFE3",
+      "brand": "SEMPERIT",
+      "price": 17000,
+      "designation": "215/70 R15 109/107S VAN-LIFE3",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51386",
+      "dimension": "225/65 R16C 112/110R VC U VANCONTACT ULTRA 8PR",
+      "brand": "CONTINENTAL",
+      "price": 20000,
+      "designation": "225/65 R16C 112/110R VC U VANCONTACT ULTRA 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51387",
+      "dimension": "205/70 R15 C 106/104 R VC U VANCONTACT ULTRA 8PR",
+      "brand": "CONTINENTAL",
+      "price": 17000,
+      "designation": "205/70 R15 C 106/104 R VC U VANCONTACT ULTRA 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51388",
+      "dimension": "195 R14 C 106/104 Q VANC100 CONTIVANCONTACT 100 8PR",
+      "brand": "CONTINENTAL",
+      "price": 16000,
+      "designation": "195 R14 C 106/104 Q VANC100 CONTIVANCONTACT 100 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51392",
+      "dimension": "265/70 R17 115T FR CROSSCONTACT H/T",
+      "brand": "CONTINENTAL",
+      "price": 26700,
+      "designation": "265/70 R17 115T FR CROSSCONTACT H/T",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51393",
+      "dimension": "235/65 R16C 115/113 R CONTI VANCONTACT 100 8PR",
+      "brand": "CONTINENTAL",
+      "price": 24300,
+      "designation": "235/65 R16C 115/113 R CONTI VANCONTACT 100 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51394",
+      "dimension": "205/65 R16C 107/105 T HECVAN",
+      "brand": "MATADOR",
+      "price": 20300,
+      "designation": "205/65 R16C 107/105 T HECVAN",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51395",
+      "dimension": "195/75 R16C 110/108R VANC100 CONTIVANCONTACTACT 100 10PR",
+      "brand": "CONTINENTAL",
+      "price": 19900,
+      "designation": "195/75 R16C 110/108R VANC100 CONTIVANCONTACTACT 100 10PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51500",
+      "dimension": "185 R14C   102/100 R",
+      "brand": "IRIS/STORMY",
+      "price": 10300,
+      "designation": "185 R14C   102/100 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51501",
+      "dimension": "185 R15C   103/101 R",
+      "brand": "IRIS/STORMY",
+      "price": 10700,
+      "designation": "185 R15C   103/101 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51502",
+      "dimension": "195/70 R15C   104/102 S",
+      "brand": "IRIS/STORMY",
+      "price": 11000,
+      "designation": "195/70 R15C   104/102 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51503",
+      "dimension": "195/75 R16C  107/105 S",
+      "brand": "IRIS/STORMY",
+      "price": 14200,
+      "designation": "195/75 R16C  107/105 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51504",
+      "dimension": "195 R14C  106/104 R",
+      "brand": "IRIS/STORMY",
+      "price": 13100,
+      "designation": "195 R14C  106/104 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51505",
+      "dimension": "195 R 15 C  106/104R",
+      "brand": "IRIS/STORMY",
+      "price": 11500.01,
+      "designation": "195 R 15 C  106/104R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51506",
+      "dimension": "205/70R15C  106/104 S",
+      "brand": "IRIS/STORMY",
+      "price": 11500.01,
+      "designation": "205/70R15C  106/104 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51507",
+      "dimension": "215/70R15C  109/107 S",
+      "brand": "IRIS/STORMY",
+      "price": 12500,
+      "designation": "215/70R15C  109/107 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51508",
+      "dimension": "215/70R16 100 H",
+      "brand": "IRIS/AURES",
+      "price": 13700.01,
+      "designation": "215/70R16 100 H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51509",
+      "dimension": "215/75R15  100T",
+      "brand": "IRIS/AURES",
+      "price": 11800,
+      "designation": "215/75R15  100T",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51513",
+      "dimension": "225/65 R16C  112/110S",
+      "brand": "STORMY/IRIS",
+      "price": 14500,
+      "designation": "225/65 R16C  112/110S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51514",
+      "dimension": "235/70 R16  106H",
+      "brand": "AURES/IRIS",
+      "price": 14500,
+      "designation": "235/70 R16  106H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51515",
+      "dimension": "145 R13C 88/86 R",
+      "brand": "IRIS/STORMY",
+      "price": 7000,
+      "designation": "145 R13C 88/86 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51516",
+      "dimension": "155 R13C 85/83 R",
+      "brand": "IRIS/STORMY",
+      "price": 7100,
+      "designation": "155 R13C 85/83 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51517",
+      "dimension": "165 R13C 91/89 R",
+      "brand": "IRIS/STORMY",
+      "price": 8100,
+      "designation": "165 R13C 91/89 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51518",
+      "dimension": "205/75 R16C 113/111 S",
+      "brand": "IRIS/STORMY",
+      "price": 12900,
+      "designation": "205/75 R16C 113/111 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51519",
+      "dimension": "205 R16C 110/108 R",
+      "brand": "IRIS/STORMY",
+      "price": 13300,
+      "designation": "205 R16C 110/108 R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51520",
+      "dimension": "255/70 R15C 112/110S",
+      "brand": "IRIS/STORMY",
+      "price": 17500,
+      "designation": "255/70 R15C 112/110S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51521",
+      "dimension": "225/70 R15C 112/110S",
+      "brand": "IRIS/STORMY",
+      "price": 13200,
+      "designation": "225/70 R15C 112/110S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51522",
+      "dimension": "215/70 R16C 108/106S",
+      "brand": "IRIS/STORMY",
+      "price": 14000,
+      "designation": "215/70 R16C 108/106S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51523",
+      "dimension": "215/75 R16C 116/14S",
+      "brand": "IRIS/STORMY",
+      "price": 14200,
+      "designation": "215/75 R16C 116/14S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51524",
+      "dimension": "235/65 R16C 115/113S",
+      "brand": "IRIS/STORMY",
+      "price": 16200.009999999998,
+      "designation": "235/65 R16C 115/113S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51526",
+      "dimension": "215 R15C 109/107R",
+      "brand": "IRIS/STORMY",
+      "price": 16800,
+      "designation": "215 R15C 109/107R",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51527",
+      "dimension": "255/70 R16 111H",
+      "brand": "IRIS/AURES",
+      "price": 20400,
+      "designation": "255/70 R16 111H",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51528",
+      "dimension": "225/75 R16C 116/114 S",
+      "brand": "IRIS/STORMY",
+      "price": 18500,
+      "designation": "225/75 R16C 116/114 S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51700",
+      "dimension": "155 R12C FULLPOWER PT825 Plus TL 88/86 N 8PR",
+      "brand": "PETLAS",
+      "price": 10750,
+      "designation": "155 R12C FULLPOWER PT825 Plus TL 88/86 N 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51701",
+      "dimension": "185 R15C FULLPOWER PT825 Plus TL 103/102 R 8PR",
+      "brand": "PETLAS",
+      "price": 16200,
+      "designation": "185 R15C FULLPOWER PT825 Plus TL 103/102 R 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51702",
+      "dimension": "205 R14C FULLPOWER PT825 Plus TL 109/107 P 8PR",
+      "brand": "PETLAS",
+      "price": 17500,
+      "designation": "205 R14C FULLPOWER PT825 Plus TL 109/107 P 8PR",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51703",
+      "dimension": "215 R14C FULLPOWER PT825 Plus TL 112/110 P 8PR",
+      "brand": "PETLAS",
+      "price": 17800,
+      "designation": "215 R14C FULLPOWER PT825 Plus TL 112/110 P 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51704",
+      "dimension": "215/65 R16C FULLPOWER PT825 Plus TL 109/107 R 8PR",
+      "brand": "PETLAS",
+      "price": 21900,
+      "designation": "215/65 R16C FULLPOWER PT825 Plus TL 109/107 R 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51705",
+      "dimension": "LT245/75 R16 Peaklander A/T TL 120/116S 10PR LRE RWL",
+      "brand": "PETLAS",
+      "price": 33600,
+      "designation": "LT245/75 R16 Peaklander A/T TL 120/116S 10PR LRE RWL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51707",
+      "dimension": "LT285/70 R17 Peaklander M/T TL 121/118Q 10PR LRE",
+      "brand": "PETLAS",
+      "price": 42000.009999999995,
+      "designation": "LT285/70 R17 Peaklander M/T TL 121/118Q 10PR LRE",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "51718",
+      "dimension": "LT285/75 R16 Peaklander A/T TL 116/113R 6PR LRC RWL",
+      "brand": "PETLAS",
+      "price": 39400,
+      "designation": "LT285/75 R16 Peaklander A/T TL 116/113R 6PR LRC RWL",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "51719",
+      "dimension": "5.00 R12C FULLPOWER PT825 Plus TL 83/81 P 8PR",
+      "brand": "PETLAS",
+      "price": 11600,
+      "designation": "5.00 R12C FULLPOWER PT825 Plus TL 83/81 P 8PR",
+      "type": "LEGER",
+      "isEnabled": true
+    },
+    {
+      "code": "52208",
+      "dimension": "12 R22.5 152/148K HSC1 ED EU LRH 16 PR M+S 3PMSF",
+      "brand": "CONTINENTAL",
+      "price": 90344.73999999999,
+      "designation": "12 R22.5 152/148K HSC1 ED EU LRH 16 PR M+S 3PMSF",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52334",
+      "dimension": "385/65 R22.5 160K (158L) CXT3 ED CONTI CROSSTRAC HT3 ED LRL 20 PR MIXTE",
+      "brand": "CONTINENTAL",
+      "price": 101500.01,
+      "designation": "385/65 R22.5 160K (158L) CXT3 ED CONTI CROSSTRAC HT3 ED LRL 20 PR MIXTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52335",
+      "dimension": "235/75 R17.5 132/130M RUNNER F2 RUNNER EU LRF 12 PR M+S",
+      "brand": "SEMPERIT",
+      "price": 49400,
+      "designation": "235/75 R17.5 132/130M RUNNER F2 RUNNER EU LRF 12 PR M+S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52348",
+      "dimension": "205/75 R17.5 124/122 TL LS3 CONTI HYBRID LS3 LRF 12 PR M+S",
+      "brand": "CONTINENTAL",
+      "price": 43500,
+      "designation": "205/75 R17.5 124/122 TL LS3 CONTI HYBRID LS3 LRF 12 PR M+S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52349",
+      "dimension": "215/75 R17.5 126/124 M TL LS3 CONTI HYBRID LS3 EU LRF PR 12 M+S",
+      "brand": "CONTINENTAL",
+      "price": 44000,
+      "designation": "215/75 R17.5 126/124 M TL LS3 CONTI HYBRID LS3 EU LRF PR 12 M+S",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52351",
+      "dimension": "315/80 R 22.5 TL156/150 L (154M) M+S IT -S90 STIR ROUTE",
+      "brand": "PIRELLI",
+      "price": 71600.01,
+      "designation": "315/80 R 22.5 TL156/150 L (154M) M+S IT -S90 STIR ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52352",
+      "dimension": "315/80 R 22.5 TL156/150 L (154M) M+S NEXTRM STIR ROUTE",
+      "brand": "PIRELLI",
+      "price": 71600.01,
+      "designation": "315/80 R 22.5 TL156/150 L (154M) M+S NEXTRM STIR ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52353",
+      "dimension": "315/80 R22.5 TL 156/150L (154M) MS IT-D90 DRIVE ROUTE",
+      "brand": "PIRELLI",
+      "price": 72700.01,
+      "designation": "315/80 R22.5 TL 156/150L (154M) MS IT-D90 DRIVE ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52354",
+      "dimension": "315/80 R22.5 TL156/150L (154M) M+S H02 COLDD DRIVE ROUTE",
+      "brand": "PIRELLI",
+      "price": 72700.01,
+      "designation": "315/80 R22.5 TL156/150L (154M) M+S H02 COLDD DRIVE ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52355",
+      "dimension": "315/80 R22.5 TL 156/150L (154M) M+S NEXTRD DRIVE ROUTE",
+      "brand": "PIRELLI",
+      "price": 72700.01,
+      "designation": "315/80 R22.5 TL 156/150L (154M) M+S NEXTRD DRIVE ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52356",
+      "dimension": "385/65 R22.5 160K (158L) FRTM+SPLST25 ROUTE",
+      "brand": "PIRELLI",
+      "price": 75500,
+      "designation": "385/65 R22.5 160K (158L) FRTM+SPLST25 ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52357",
+      "dimension": "13 R22.5 TL 156/150 KM+S* FG88 MIXTE",
+      "brand": "PIRELLI",
+      "price": 74000,
+      "designation": "13 R22.5 TL 156/150 KM+S* FG88 MIXTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52358",
+      "dimension": "315/80 R22.5 TL 156/150 KM+S FG88 MIXTE STIR",
+      "brand": "PIRELLI",
+      "price": 70400,
+      "designation": "315/80 R22.5 TL 156/150 KM+S FG88 MIXTE STIR",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52359",
+      "dimension": "315/80 R22.5 TL 156/150 KM+S TG88 MIXTE DRIVE",
+      "brand": "PIRELLI",
+      "price": 74900.01,
+      "designation": "315/80 R22.5 TL 156/150 KM+S TG88 MIXTE DRIVE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52360",
+      "dimension": "295/80 R22.5 TL 154/149 M COMFORT FH95C ROUTE",
+      "brand": "PIRELLI",
+      "price": 68100,
+      "designation": "295/80 R22.5 TL 154/149 M COMFORT FH95C ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52362",
+      "dimension": "315/80 R22.5 TL 156/150 L(154M) H02 COLDS STIR ROUTE",
+      "brand": "PIRELLI",
+      "price": 71600.01,
+      "designation": "315/80 R22.5 TL 156/150 L(154M) H02 COLDS STIR ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52363",
+      "dimension": "11 R22.5 TL 148/145 K (0)FG 85 MIXTE",
+      "brand": "PIRELLI",
+      "price": 68200,
+      "designation": "11 R22.5 TL 148/145 K (0)FG 85 MIXTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52364",
+      "dimension": "12 R22.5 TL 152/148M PLUS M+S FR25 Route",
+      "brand": "PIRELLI",
+      "price": 67800,
+      "designation": "12 R22.5 TL 152/148M PLUS M+S FR25 Route",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52365",
+      "dimension": "8.5 R17.5 TL 121/120 M PLUS M+S LS97",
+      "brand": "PIRELLI",
+      "price": 34000,
+      "designation": "8.5 R17.5 TL 121/120 M PLUS M+S LS97",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52366",
+      "dimension": "12 R22.5 152/148 L M+SFG85 Mixte",
+      "brand": "PIRELLI",
+      "price": 69500,
+      "designation": "12 R22.5 152/148 L M+SFG85 Mixte",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52367",
+      "dimension": "11 R22.5 TL 148/145 L16 M+S FR25 ROUTE",
+      "brand": "PIRELLI",
+      "price": 67100,
+      "designation": "11 R22.5 TL 148/145 L16 M+S FR25 ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52368",
+      "dimension": "10 R22.5 TL 144/142M M+S LS 97 ROUTE",
+      "brand": "PIRELLI",
+      "price": 54100,
+      "designation": "10 R22.5 TL 144/142M M+S LS 97 ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52369",
+      "dimension": "315/80 R22.5 156/150K CXD3 ED HD3 PR18 MIXTE DRIVE",
+      "brand": "CONTINENTAL",
+      "price": 93800,
+      "designation": "315/80 R22.5 156/150K CXD3 ED HD3 PR18 MIXTE DRIVE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52371",
+      "dimension": "295/80 R22.5 154/149M RUNNER F2 LRH 16PR M+S 3PMSF",
+      "brand": "SEMPERIT",
+      "price": 79900.01,
+      "designation": "295/80 R22.5 154/149M RUNNER F2 LRH 16PR M+S 3PMSF",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52372",
+      "dimension": "225/75 R17.5 129/127 M TL LS3 CONTI HYBRID LS3 EU LRF PR 12 M+S ROUTE",
+      "brand": "CONTINENTAL",
+      "price": 53600.009999999995,
+      "designation": "225/75 R17.5 129/127 M TL LS3 CONTI HYBRID LS3 EU LRF PR 12 M+S ROUTE",
+      "type": "LEGER",
+      "isEnabled": false
+    },
+    {
+      "code": "52373",
+      "dimension": "275/70 R22.5 152/148 J CUA 5 M+S CONTI URBAN HA 5 M+S LRH 16PR",
+      "brand": "CONTINENTAL",
+      "price": 85600,
+      "designation": "275/70 R22.5 152/148 J CUA 5 M+S CONTI URBAN HA 5 M+S LRH 16PR",
+      "type": "LEGER",
+      "isEnabled": false
+    }
+  ]
+}

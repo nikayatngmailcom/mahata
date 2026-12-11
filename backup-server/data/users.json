@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "7cc4c082-0ade-4506-9e6b-1fdf69a57d2c",
+      "firstName": "ujhhg",
+      "lastName": "hhgh",
+      "email": "ghfdhgfgh@gmail.com",
+      "phoneNumber": "0542257310",
+      "carteGriseNum": "01457-115-01",
+      "lang": "ar",
+      "passwordSalt": "420f5133dff7250d1e889371907b3bef",
+      "passwordHash": "b08186f023aa685f9dcd775368e85f67fec31b805e9d5b84ea9bc3660e641ccca575e6e13a4d9c9e9fbb3f615dff3ed86f23519007c43ccafb0ebb64a71a89b5",
+      "isVerified": true,
+      "createdAt": "2026-12-11T21:48:14.747Z"
+    }
+  ]
+}

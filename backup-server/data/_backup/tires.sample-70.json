@@ -1,0 +1,496 @@
+{
+  "_note": "كتالوج تجريبي للاختبار. استبدله بالكتالوج الرسمي عند التشغيل الفعلي.",
+  "sample": true,
+  "products": [
+    {
+      "code": "PNEU-0001",
+      "dimension": "155/70 R13",
+      "brand": "KLEBER",
+      "price": 7900,
+      "designation": "KLEBER 155/70 R13"
+    },
+    {
+      "code": "PNEU-0002",
+      "dimension": "155/70 R13",
+      "brand": "CONTINENTAL",
+      "price": 8100,
+      "designation": "CONTINENTAL 155/70 R13"
+    },
+    {
+      "code": "PNEU-0003",
+      "dimension": "155/70 R13",
+      "brand": "TRIANGLE",
+      "price": 8200,
+      "designation": "TRIANGLE 155/70 R13"
+    },
+    {
+      "code": "PNEU-0004",
+      "dimension": "165/70 R13",
+      "brand": "GOODYEAR",
+      "price": 8800,
+      "designation": "GOODYEAR 165/70 R13"
+    },
+    {
+      "code": "PNEU-0005",
+      "dimension": "165/70 R13",
+      "brand": "IRIS",
+      "price": 9000,
+      "designation": "IRIS 165/70 R13"
+    },
+    {
+      "code": "PNEU-0006",
+      "dimension": "165/70 R13",
+      "brand": "MICHELIN",
+      "price": 9100,
+      "designation": "MICHELIN 165/70 R13"
+    },
+    {
+      "code": "PNEU-0007",
+      "dimension": "175/70 R13",
+      "brand": "KLEBER",
+      "price": 10100,
+      "designation": "KLEBER 175/70 R13"
+    },
+    {
+      "code": "PNEU-0008",
+      "dimension": "175/70 R13",
+      "brand": "CONTINENTAL",
+      "price": 10200,
+      "designation": "CONTINENTAL 175/70 R13"
+    },
+    {
+      "code": "PNEU-0009",
+      "dimension": "175/70 R13",
+      "brand": "TRIANGLE",
+      "price": 10300,
+      "designation": "TRIANGLE 175/70 R13"
+    },
+    {
+      "code": "PNEU-0010",
+      "dimension": "165/65 R14",
+      "brand": "GOODYEAR",
+      "price": 11000,
+      "designation": "GOODYEAR 165/65 R14"
+    },
+    {
+      "code": "PNEU-0011",
+      "dimension": "165/65 R14",
+      "brand": "IRIS",
+      "price": 11100,
+      "designation": "IRIS 165/65 R14"
+    },
+    {
+      "code": "PNEU-0012",
+      "dimension": "165/65 R14",
+      "brand": "MICHELIN",
+      "price": 11200,
+      "designation": "MICHELIN 165/65 R14"
+    },
+    {
+      "code": "PNEU-0013",
+      "dimension": "175/65 R14",
+      "brand": "KLEBER",
+      "price": 12000,
+      "designation": "KLEBER 175/65 R14"
+    },
+    {
+      "code": "PNEU-0014",
+      "dimension": "175/65 R14",
+      "brand": "CONTINENTAL",
+      "price": 12100,
+      "designation": "CONTINENTAL 175/65 R14"
+    },
+    {
+      "code": "PNEU-0015",
+      "dimension": "175/65 R14",
+      "brand": "TRIANGLE",
+      "price": 12300,
+      "designation": "TRIANGLE 175/65 R14"
+    },
+    {
+      "code": "PNEU-0016",
+      "dimension": "185/65 R14",
+      "brand": "GOODYEAR",
+      "price": 11000,
+      "designation": "GOODYEAR 185/65 R14"
+    },
+    {
+      "code": "PNEU-0017",
+      "dimension": "185/65 R14",
+      "brand": "IRIS",
+      "price": 11100,
+      "designation": "IRIS 185/65 R14"
+    },
+    {
+      "code": "PNEU-0018",
+      "dimension": "185/65 R14",
+      "brand": "MICHELIN",
+      "price": 11300,
+      "designation": "MICHELIN 185/65 R14"
+    },
+    {
+      "code": "PNEU-0019",
+      "dimension": "185/60 R15",
+      "brand": "KLEBER",
+      "price": 12000,
+      "designation": "KLEBER 185/60 R15"
+    },
+    {
+      "code": "PNEU-0020",
+      "dimension": "185/60 R15",
+      "brand": "CONTINENTAL",
+      "price": 12100,
+      "designation": "CONTINENTAL 185/60 R15"
+    },
+    {
+      "code": "PNEU-0021",
+      "dimension": "185/60 R15",
+      "brand": "TRIANGLE",
+      "price": 12300,
+      "designation": "TRIANGLE 185/60 R15"
+    },
+    {
+      "code": "PNEU-0022",
+      "dimension": "195/65 R15",
+      "brand": "GOODYEAR",
+      "price": 13300,
+      "designation": "GOODYEAR 195/65 R15"
+    },
+    {
+      "code": "PNEU-0023",
+      "dimension": "195/65 R15",
+      "brand": "IRIS",
+      "price": 13500,
+      "designation": "IRIS 195/65 R15"
+    },
+    {
+      "code": "PNEU-0024",
+      "dimension": "195/65 R15",
+      "brand": "MICHELIN",
+      "price": 13600,
+      "designation": "MICHELIN 195/65 R15"
+    },
+    {
+      "code": "PNEU-0025",
+      "dimension": "195/60 R15",
+      "brand": "KLEBER",
+      "price": 14400,
+      "designation": "KLEBER 195/60 R15"
+    },
+    {
+      "code": "PNEU-0026",
+      "dimension": "195/60 R15",
+      "brand": "CONTINENTAL",
+      "price": 14600,
+      "designation": "CONTINENTAL 195/60 R15"
+    },
+    {
+      "code": "PNEU-0027",
+      "dimension": "195/60 R15",
+      "brand": "TRIANGLE",
+      "price": 14700,
+      "designation": "TRIANGLE 195/60 R15"
+    },
+    {
+      "code": "PNEU-0028",
+      "dimension": "205/55 R16",
+      "brand": "GOODYEAR",
+      "price": 17500,
+      "designation": "GOODYEAR 205/55 R16"
+    },
+    {
+      "code": "PNEU-0029",
+      "dimension": "205/55 R16",
+      "brand": "IRIS",
+      "price": 17700,
+      "designation": "IRIS 205/55 R16"
+    },
+    {
+      "code": "PNEU-0030",
+      "dimension": "205/55 R16",
+      "brand": "MICHELIN",
+      "price": 17800,
+      "designation": "MICHELIN 205/55 R16"
+    },
+    {
+      "code": "PNEU-0031",
+      "dimension": "205/60 R16",
+      "brand": "KLEBER",
+      "price": 14900,
+      "designation": "KLEBER 205/60 R16"
+    },
+    {
+      "code": "PNEU-0032",
+      "dimension": "205/60 R16",
+      "brand": "CONTINENTAL",
+      "price": 15100,
+      "designation": "CONTINENTAL 205/60 R16"
+    },
+    {
+      "code": "PNEU-0033",
+      "dimension": "205/60 R16",
+      "brand": "TRIANGLE",
+      "price": 15200,
+      "designation": "TRIANGLE 205/60 R16"
+    },
+    {
+      "code": "PNEU-0034",
+      "dimension": "215/55 R17",
+      "brand": "GOODYEAR",
+      "price": 20000,
+      "designation": "GOODYEAR 215/55 R17"
+    },
+    {
+      "code": "PNEU-0035",
+      "dimension": "215/55 R17",
+      "brand": "IRIS",
+      "price": 20100,
+      "designation": "IRIS 215/55 R17"
+    },
+    {
+      "code": "PNEU-0036",
+      "dimension": "225/45 R17",
+      "brand": "IRIS",
+      "price": 22500,
+      "designation": "IRIS 225/45 R17"
+    },
+    {
+      "code": "PNEU-0037",
+      "dimension": "225/45 R17",
+      "brand": "MICHELIN",
+      "price": 22700,
+      "designation": "MICHELIN 225/45 R17"
+    },
+    {
+      "code": "PNEU-0038",
+      "dimension": "215/60 R16",
+      "brand": "MICHELIN",
+      "price": 18200,
+      "designation": "MICHELIN 215/60 R16"
+    },
+    {
+      "code": "PNEU-0039",
+      "dimension": "215/60 R16",
+      "brand": "GOODYEAR",
+      "price": 18300,
+      "designation": "GOODYEAR 215/60 R16"
+    },
+    {
+      "code": "PNEU-0040",
+      "dimension": "215/60 R16",
+      "brand": "IRIS",
+      "price": 18500,
+      "designation": "IRIS 215/60 R16"
+    },
+    {
+      "code": "PNEU-0041",
+      "dimension": "225/65 R17",
+      "brand": "TRIANGLE",
+      "price": 24800,
+      "designation": "TRIANGLE 225/65 R17"
+    },
+    {
+      "code": "PNEU-0042",
+      "dimension": "225/65 R17",
+      "brand": "KLEBER",
+      "price": 25000,
+      "designation": "KLEBER 225/65 R17"
+    },
+    {
+      "code": "PNEU-0043",
+      "dimension": "235/55 R18",
+      "brand": "KLEBER",
+      "price": 33200,
+      "designation": "KLEBER 235/55 R18"
+    },
+    {
+      "code": "PNEU-0044",
+      "dimension": "235/55 R18",
+      "brand": "CONTINENTAL",
+      "price": 33300,
+      "designation": "CONTINENTAL 235/55 R18"
+    },
+    {
+      "code": "PNEU-0045",
+      "dimension": "265/65 R17",
+      "brand": "CONTINENTAL",
+      "price": 30900,
+      "designation": "CONTINENTAL 265/65 R17"
+    },
+    {
+      "code": "PNEU-0046",
+      "dimension": "265/65 R17",
+      "brand": "TRIANGLE",
+      "price": 28900,
+      "designation": "TRIANGLE 265/65 R17"
+    },
+    {
+      "code": "PNEU-0047",
+      "dimension": "7.50 R16",
+      "brand": "TRIANGLE",
+      "price": 24600,
+      "designation": "TRIANGLE 7.50 R16"
+    },
+    {
+      "code": "PNEU-0048",
+      "dimension": "7.50 R16",
+      "brand": "KLEBER",
+      "price": 24800,
+      "designation": "KLEBER 7.50 R16"
+    },
+    {
+      "code": "PNEU-0049",
+      "dimension": "7.50 R16",
+      "brand": "CONTINENTAL",
+      "price": 24900,
+      "designation": "CONTINENTAL 7.50 R16"
+    },
+    {
+      "code": "PNEU-0050",
+      "dimension": "8.25 R16",
+      "brand": "MICHELIN",
+      "price": 28400,
+      "designation": "MICHELIN 8.25 R16"
+    },
+    {
+      "code": "PNEU-0051",
+      "dimension": "8.25 R16",
+      "brand": "GOODYEAR",
+      "price": 28500,
+      "designation": "GOODYEAR 8.25 R16"
+    },
+    {
+      "code": "PNEU-0052",
+      "dimension": "8.25 R16",
+      "brand": "IRIS",
+      "price": 28600,
+      "designation": "IRIS 8.25 R16"
+    },
+    {
+      "code": "PNEU-0053",
+      "dimension": "9.00 R20",
+      "brand": "TRIANGLE",
+      "price": 42500,
+      "designation": "TRIANGLE 9.00 R20"
+    },
+    {
+      "code": "PNEU-0054",
+      "dimension": "9.00 R20",
+      "brand": "KLEBER",
+      "price": 42600,
+      "designation": "KLEBER 9.00 R20"
+    },
+    {
+      "code": "PNEU-0055",
+      "dimension": "9.00 R20",
+      "brand": "CONTINENTAL",
+      "price": 42700,
+      "designation": "CONTINENTAL 9.00 R20"
+    },
+    {
+      "code": "PNEU-0056",
+      "dimension": "10.00 R20",
+      "brand": "MICHELIN",
+      "price": 51200,
+      "designation": "MICHELIN 10.00 R20"
+    },
+    {
+      "code": "PNEU-0057",
+      "dimension": "10.00 R20",
+      "brand": "GOODYEAR",
+      "price": 51300,
+      "designation": "GOODYEAR 10.00 R20"
+    },
+    {
+      "code": "PNEU-0058",
+      "dimension": "10.00 R20",
+      "brand": "IRIS",
+      "price": 51400,
+      "designation": "IRIS 10.00 R20"
+    },
+    {
+      "code": "PNEU-0059",
+      "dimension": "11.00 R20",
+      "brand": "TRIANGLE",
+      "price": 58000,
+      "designation": "TRIANGLE 11.00 R20"
+    },
+    {
+      "code": "PNEU-0060",
+      "dimension": "11.00 R20",
+      "brand": "KLEBER",
+      "price": 58100,
+      "designation": "KLEBER 11.00 R20"
+    },
+    {
+      "code": "PNEU-0061",
+      "dimension": "11.00 R20",
+      "brand": "CONTINENTAL",
+      "price": 58300,
+      "designation": "CONTINENTAL 11.00 R20"
+    },
+    {
+      "code": "PNEU-0062",
+      "dimension": "12.00 R20",
+      "brand": "MICHELIN",
+      "price": 64600,
+      "designation": "MICHELIN 12.00 R20"
+    },
+    {
+      "code": "PNEU-0063",
+      "dimension": "12.00 R20",
+      "brand": "GOODYEAR",
+      "price": 64700,
+      "designation": "GOODYEAR 12.00 R20"
+    },
+    {
+      "code": "PNEU-0064",
+      "dimension": "12.00 R20",
+      "brand": "IRIS",
+      "price": 64900,
+      "designation": "IRIS 12.00 R20"
+    },
+    {
+      "code": "PNEU-0065",
+      "dimension": "195 R14C",
+      "brand": "TRIANGLE",
+      "price": 14100,
+      "designation": "TRIANGLE 195 R14C"
+    },
+    {
+      "code": "PNEU-0066",
+      "dimension": "195 R14C",
+      "brand": "KLEBER",
+      "price": 14200,
+      "designation": "KLEBER 195 R14C"
+    },
+    {
+      "code": "PNEU-0067",
+      "dimension": "195 R14C",
+      "brand": "CONTINENTAL",
+      "price": 14400,
+      "designation": "CONTINENTAL 195 R14C"
+    },
+    {
+      "code": "PNEU-0068",
+      "dimension": "205/70 R15C",
+      "brand": "MICHELIN",
+      "price": 16100,
+      "designation": "MICHELIN 205/70 R15C"
+    },
+    {
+      "code": "PNEU-0069",
+      "dimension": "205/70 R15C",
+      "brand": "GOODYEAR",
+      "price": 16300,
+      "designation": "GOODYEAR 205/70 R15C"
+    },
+    {
+      "code": "PNEU-0070",
+      "dimension": "205/70 R15C",
+      "brand": "IRIS",
+      "price": 16400,
+      "designation": "IRIS 205/70 R15C"
+    }
+  ]
+}
